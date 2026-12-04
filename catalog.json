@@ -2,12 +2,12 @@
   "version": 2,
   "source": "FCData public objective pages",
   "sourceUrl": "https://fcdata.io/objectives",
-  "updatedAt": "2026-12-04T13:53:54.752484+00:00",
+  "updatedAt": "2026-12-04T23:17:42.500201+00:00",
   "sourceMode": "SCHEDULED STATIC UPDATE",
   "live": false,
-  "totalFound": 47,
-  "reportedActive": 47,
-  "detailCount": 47,
+  "totalFound": 41,
+  "reportedActive": 41,
+  "detailCount": 41,
   "skipped": 0,
   "coverage": "complete",
   "warnings": [
@@ -15,6 +15,132 @@
     "Scheduled snapshot; manual progress only."
   ],
   "groups": [
+    {
+      "sourceKey": "fcdata:273",
+      "sourceUrl": "https://fcdata.io/objectives/273-play-3/",
+      "title": "Play 3",
+      "category": "Campaign",
+      "expires": "2027-01-14T08:59",
+      "reward": "4x 85+ Gold Players Pack · 250 PL Barclaysmen Tokens",
+      "countHint": 1,
+      "tasks": [
+        {
+          "description": "Play 3",
+          "metric": "matches",
+          "target": 3,
+          "mode": "Any",
+          "rule": "Play 3 matches in any FUT game mode."
+        }
+      ],
+      "detailStatus": "complete",
+      "sp": 0,
+      "notes": "Imported from independent FCData. Confirm all restrictions in game."
+    },
+    {
+      "sourceKey": "fcdata:247",
+      "sourceUrl": "https://fcdata.io/objectives/247-ultimate-gauntlet-5/",
+      "title": "Ultimate Gauntlet 5",
+      "category": "Campaign",
+      "expires": "2026-12-11T18:59",
+      "reward": "250 PL Barclaysmen Tokens · 4x 85+ Gold Players Pack",
+      "countHint": 10,
+      "tasks": [
+        {
+          "description": "Score in 14",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Score at least 1 goal in 14 separate matches in the Ultimate Gauntlet 5."
+        },
+        {
+          "description": "Score in 10",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Score at least 1 goal in 10 separate matches in the Ultimate Gauntlet 5."
+        },
+        {
+          "description": "Double Perfect",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Win all 3 matches in a single Ultimate Gauntlet 5 round, twice."
+        },
+        {
+          "description": "Perfect Round",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Win all 3 matches in a single Ultimate Gauntlet 5 round."
+        },
+        {
+          "description": "A Pair of Doubles",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Win at least 2 matches in a single Ultimate Gauntlet 5 round, twice."
+        },
+        {
+          "description": "Doubles",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Win at least 2 matches in a single Ultimate Gauntlet 5 round."
+        },
+        {
+          "description": "Win 3",
+          "metric": "wins",
+          "target": 3,
+          "mode": "Any",
+          "rule": "Win 3 matches in the Ultimate Gauntlet 5."
+        },
+        {
+          "description": "Win 1",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Win 1 match in the Ultimate Gauntlet 5."
+        },
+        {
+          "description": "Score in 4",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Score at least 1 goal in 4 separate matches in the Ultimate Gauntlet 5."
+        },
+        {
+          "description": "Score 1",
+          "metric": "goals",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Score 1 goal in the Ultimate Gauntlet 5."
+        }
+      ],
+      "detailStatus": "complete",
+      "sp": 0,
+      "notes": "Imported from independent FCData. Confirm all restrictions in game."
+    },
+    {
+      "sourceKey": "fcdata:203",
+      "sourceUrl": "https://fcdata.io/objectives/203-ultimate-weekly-play-objective-week-4/",
+      "title": "Ultimate Weekly Play Objective Week 4",
+      "category": "Campaign",
+      "expires": "2026-12-11T18:59",
+      "reward": "Shadow",
+      "countHint": 1,
+      "tasks": [
+        {
+          "description": "Play 2",
+          "metric": "matches",
+          "target": 2,
+          "mode": "Any",
+          "rule": "Play 2 matches in any game mode."
+        }
+      ],
+      "detailStatus": "complete",
+      "sp": 0,
+      "notes": "Imported from independent FCData. Confirm all restrictions in game."
+    },
     {
       "sourceKey": "fcdata:218",
       "sourceUrl": "https://fcdata.io/objectives/218-weekly-rush-points/",
@@ -142,34 +268,76 @@
       "notes": "Imported from independent FCData. Confirm all restrictions in game."
     },
     {
-      "sourceKey": "fcdata:264",
-      "sourceUrl": "https://fcdata.io/objectives/264-london-blues/",
-      "title": "London Blues",
-      "category": "Season",
-      "expires": "2027-01-14T08:59",
-      "reward": "88 Frank Lampard (loan) · 300 PL Barclaysmen Tokens",
-      "countHint": 3,
+      "sourceKey": "fcdata:220",
+      "sourceUrl": "https://fcdata.io/objectives/220-daily-objectives/",
+      "title": "Daily Objectives",
+      "category": "Daily",
+      "expires": "2026-12-10T18:59",
+      "reward": "10",
+      "countHint": 2,
       "tasks": [
         {
-          "description": "POTY",
+          "description": "Play 1",
           "metric": "custom",
           "target": 1,
           "mode": "Any",
-          "rule": "Assist at least 2 goals in the PL Barclaysmen Live Event with a through ball using a player from England."
+          "rule": "Play 1 match in any FUT game mode."
         },
         {
-          "description": "Champions",
-          "metric": "matches",
-          "target": 10,
-          "mode": "Champions",
-          "rule": "Play 10 matches in the PL Barclaysmen Live Event with min. 1 Men’s Chelsea player in your starting 11."
-        },
-        {
-          "description": "Golden Boot",
+          "description": "Scoring Success",
           "metric": "goals",
-          "target": 5,
+          "target": 2,
           "mode": "Any",
-          "rule": "Score 5 goals in the PL Barclaysmen Live Event with a player from France."
+          "rule": "Score 2 goals in any FUT game mode."
+        }
+      ],
+      "detailStatus": "complete",
+      "sp": 0,
+      "notes": "Imported from independent FCData. Confirm all restrictions in game."
+    },
+    {
+      "sourceKey": "fcdata:270",
+      "sourceUrl": "https://fcdata.io/objectives/270-season-3-pl-barclaysmen-tiered-objective/",
+      "title": "Season 3 PL Barclaysmen Tiered Objective",
+      "category": "Campaign",
+      "expires": "2027-01-14T08:59",
+      "reward": "No reward listed",
+      "countHint": 5,
+      "tasks": [
+        {
+          "description": "Tier 5",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Reach 150,000 Points in the Premier League Barclaysmen Live Event."
+        },
+        {
+          "description": "Tier 4",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Reach 130,000 Points in the Premier League Barclaysmen Live Event."
+        },
+        {
+          "description": "Tier 3",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Reach 110,000 Points in the Premier League Barclaysmen Live Event."
+        },
+        {
+          "description": "Tier 2",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Reach 40,000 Points in the Premier League Barclaysmen Live Event."
+        },
+        {
+          "description": "Tier 1",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Reach 17,500 Points in the Premier League Barclaysmen Live Event."
         }
       ],
       "detailStatus": "complete",
@@ -226,104 +394,34 @@
       "notes": "Imported from independent FCData. Confirm all restrictions in game."
     },
     {
-      "sourceKey": "fcdata:270",
-      "sourceUrl": "https://fcdata.io/objectives/270-season-3-pl-barclaysmen-tiered-objective/",
-      "title": "Season 3 PL Barclaysmen Tiered Objective",
-      "category": "Campaign",
+      "sourceKey": "fcdata:264",
+      "sourceUrl": "https://fcdata.io/objectives/264-london-blues/",
+      "title": "London Blues",
+      "category": "Season",
       "expires": "2027-01-14T08:59",
-      "reward": "250 PL Barclaysmen Tokens · 4x 85+ Gold Players Pack",
-      "countHint": 5,
+      "reward": "88 Frank Lampard (loan) · 300 PL Barclaysmen Tokens",
+      "countHint": 3,
       "tasks": [
         {
-          "description": "Tier 5",
+          "description": "POTY",
           "metric": "custom",
           "target": 1,
           "mode": "Any",
-          "rule": "Reach 150,000 Points in the Premier League Barclaysmen Live Event."
+          "rule": "Assist at least 2 goals in the PL Barclaysmen Live Event with a through ball using a player from England."
         },
         {
-          "description": "Tier 4",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Reach 130,000 Points in the Premier League Barclaysmen Live Event."
+          "description": "Champions",
+          "metric": "matches",
+          "target": 10,
+          "mode": "Champions",
+          "rule": "Play 10 matches in the PL Barclaysmen Live Event with min. 1 Men’s Chelsea player in your starting 11."
         },
         {
-          "description": "Tier 3",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Reach 110,000 Points in the Premier League Barclaysmen Live Event."
-        },
-        {
-          "description": "Tier 2",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Reach 40,000 Points in the Premier League Barclaysmen Live Event."
-        },
-        {
-          "description": "Tier 1",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Reach 17,500 Points in the Premier League Barclaysmen Live Event."
-        }
-      ],
-      "detailStatus": "complete",
-      "sp": 0,
-      "notes": "Imported from independent FCData. Confirm all restrictions in game."
-    },
-    {
-      "sourceKey": "fcdata:220",
-      "sourceUrl": "https://fcdata.io/objectives/220-daily-objectives/",
-      "title": "Daily Objectives",
-      "category": "Daily",
-      "expires": "2026-12-10T18:59",
-      "reward": "10",
-      "countHint": 2,
-      "tasks": [
-        {
-          "description": "Play 1",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Play 1 match in any FUT game mode."
-        },
-        {
-          "description": "Scoring Success",
+          "description": "Golden Boot",
           "metric": "goals",
-          "target": 2,
+          "target": 5,
           "mode": "Any",
-          "rule": "Score 2 goals in any FUT game mode."
-        }
-      ],
-      "detailStatus": "complete",
-      "sp": 0,
-      "notes": "Imported from independent FCData. Confirm all restrictions in game."
-    },
-    {
-      "sourceKey": "fcdata:240",
-      "sourceUrl": "https://fcdata.io/objectives/240-thunderstruck-mystery-ball/",
-      "title": "Thunderstruck Mystery Ball",
-      "category": "Campaign",
-      "expires": "2026-12-04T18:59",
-      "reward": "150 Thunderstruck Tokens",
-      "countHint": 2,
-      "tasks": [
-        {
-          "description": "Score in 3",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Score at least 1 goal in 3 separate matches in the Thunderstruck Mystery Ball Event."
-        },
-        {
-          "description": "Win 1",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Win 1 match in the Thunderstruck Mystery Ball Event."
+          "rule": "Score 5 goals in the PL Barclaysmen Live Event with a player from France."
         }
       ],
       "detailStatus": "complete",
@@ -387,174 +485,6 @@
           "target": 1,
           "mode": "Any",
           "rule": "Watch the FC Pro Open Matchday 1 broadcast for at least 15 minutes. Broadcast will go live on November 30 at 18:00 UTC until 22:00 UTC."
-        }
-      ],
-      "detailStatus": "complete",
-      "sp": 0,
-      "notes": "Imported from independent FCData. Confirm all restrictions in game."
-    },
-    {
-      "sourceKey": "fcdata:245",
-      "sourceUrl": "https://fcdata.io/objectives/245-thunder-storm/",
-      "title": "Thunder Storm",
-      "category": "Campaign",
-      "expires": "2026-12-04T18:59",
-      "reward": "100 Thunderstruck Tokens",
-      "countHint": 5,
-      "tasks": [
-        {
-          "description": "Here Comes The Boom",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "List 5 players on the Transfer Market."
-        },
-        {
-          "description": "SBC Thunderclap",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Complete 5 SBCs."
-        },
-        {
-          "description": "Sparked Out",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Rivals",
-          "rule": "Assist in 1 Division Rivals match."
-        },
-        {
-          "description": "Shock and Awe",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Squad Battles",
-          "rule": "Score a finesse goal in 2 separate matches in Squad Battles on min. Semi-Pro difficulty."
-        },
-        {
-          "description": "Lightning Bolt",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Assist in 1 match in any FUT game mode."
-        }
-      ],
-      "detailStatus": "complete",
-      "sp": 0,
-      "notes": "Imported from independent FCData. Confirm all restrictions in game."
-    },
-    {
-      "sourceKey": "fcdata:202",
-      "sourceUrl": "https://fcdata.io/objectives/202-ultimate-weekly-play-objective-week-3/",
-      "title": "Ultimate Weekly Play Objective Week 3",
-      "category": "Campaign",
-      "expires": "2026-12-04T18:59",
-      "reward": "Shadow",
-      "countHint": 1,
-      "tasks": [
-        {
-          "description": "Play 2",
-          "metric": "matches",
-          "target": 2,
-          "mode": "Any",
-          "rule": "Play 2 matches in any game mode."
-        }
-      ],
-      "detailStatus": "complete",
-      "sp": 0,
-      "notes": "Imported from independent FCData. Confirm all restrictions in game."
-    },
-    {
-      "sourceKey": "fcdata:252",
-      "sourceUrl": "https://fcdata.io/objectives/252-storm-supplies/",
-      "title": "Storm Supplies",
-      "category": "Campaign",
-      "expires": "2026-12-04T18:59",
-      "reward": "10x 80+ Gold Players Pack · 10x 84-86 Gold Players Pack",
-      "countHint": 6,
-      "tasks": [
-        {
-          "description": "Play 30",
-          "metric": "matches",
-          "target": 30,
-          "mode": "Any",
-          "rule": "Play 30 matches in Squad Battles on min. Semi-Pro difficulty (or Rush/Rivals/Champions/Live Events)."
-        },
-        {
-          "description": "Play 20",
-          "metric": "matches",
-          "target": 20,
-          "mode": "Any",
-          "rule": "Play 20 matches in Squad Battles on min. Semi-Pro difficulty (or Rush/Rivals/Champions/Live Events)."
-        },
-        {
-          "description": "Play 15",
-          "metric": "matches",
-          "target": 15,
-          "mode": "Any",
-          "rule": "Play 15 matches in Squad Battles on min. Semi-Pro difficulty (or Rush/Rivals/Champions/Live Events)."
-        },
-        {
-          "description": "Play 10",
-          "metric": "matches",
-          "target": 10,
-          "mode": "Any",
-          "rule": "Play 10 matches in Squad Battles on min. Semi-Pro difficulty (or Rush/Rivals/Champions/Live Events)."
-        },
-        {
-          "description": "Play 5",
-          "metric": "matches",
-          "target": 5,
-          "mode": "Any",
-          "rule": "Play 5 matches in Squad Battles on min. Semi-Pro difficulty (or Rush/Rivals/Champions/Live Events)."
-        },
-        {
-          "description": "Play 3",
-          "metric": "matches",
-          "target": 3,
-          "mode": "Any",
-          "rule": "Play 3 matches in Squad Battles on min. Semi-Pro difficulty (or Rush/Rivals/Champions/Live Events)."
-        }
-      ],
-      "detailStatus": "complete",
-      "sp": 0,
-      "notes": "Imported from independent FCData. Confirm all restrictions in game."
-    },
-    {
-      "sourceKey": "fcdata:234",
-      "sourceUrl": "https://fcdata.io/objectives/234-thunderstruck-live-event-completionist/",
-      "title": "Thunderstruck Live Event Completionist",
-      "category": "Campaign",
-      "expires": "2026-12-04T18:59",
-      "reward": "275 Thunderstruck Tokens",
-      "countHint": 4,
-      "tasks": [
-        {
-          "description": "Thunderstruck Mystery Ball",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Complete the Thunderstruck Mystery Ball Event Objective."
-        },
-        {
-          "description": "Silvers Daily Knockout Tournament",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Complete the Thunderstruck Silvers Daily Knockout Tournament Objective."
-        },
-        {
-          "description": "Thunderstruck Penalty Shootout",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Complete the Thunderstruck Penalty Shootout Objective."
-        },
-        {
-          "description": "Thunderstruck First to 2 Event",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Complete the Thunderstruck First to 2 Event Objective."
         }
       ],
       "detailStatus": "complete",
@@ -667,244 +597,6 @@
           "target": 1,
           "mode": "Any",
           "rule": "Win 1 match in any Football Ultimate Team game mode while using at least 3 Manchester City players from the Premier League."
-        }
-      ],
-      "detailStatus": "complete",
-      "sp": 0,
-      "notes": "Imported from independent FCData. Confirm all restrictions in game."
-    },
-    {
-      "sourceKey": "fcdata:219",
-      "sourceUrl": "https://fcdata.io/objectives/219-daily-login-upgrade-sbc-completionist/",
-      "title": "Daily Login Upgrade SBC Completionist",
-      "category": "Campaign",
-      "expires": "2026-12-04T19:00",
-      "reward": "100 Thunderstruck Tokens · Thunderstruck Premium Badge",
-      "countHint": 8,
-      "tasks": [
-        {
-          "description": "Complete 10",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Complete the Thunderstruck Daily Log in SBC 10 times."
-        },
-        {
-          "description": "Complete 9",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Complete the Thunderstruck Daily Log in SBC 9 times."
-        },
-        {
-          "description": "Complete 7",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Complete the Thunderstruck Daily Log in SBC 7 times."
-        },
-        {
-          "description": "Complete 5",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Complete the Thunderstruck Daily Log in SBC 5 times."
-        },
-        {
-          "description": "Complete 4",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Complete the Thunderstruck Daily Log in SBC 4 times."
-        },
-        {
-          "description": "Complete 3",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Complete the Thunderstruck Daily Log in SBC 3 times."
-        },
-        {
-          "description": "Complete 2",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Complete the Thunderstruck Daily Log in SBC 2 times."
-        },
-        {
-          "description": "Complete 1",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Complete the Thunderstruck Daily Log in SBC 1 time."
-        }
-      ],
-      "detailStatus": "complete",
-      "sp": 0,
-      "notes": "Imported from independent FCData. Confirm all restrictions in game."
-    },
-    {
-      "sourceKey": "fcdata:233",
-      "sourceUrl": "https://fcdata.io/objectives/233-thunderstruck-daily-play-completionist/",
-      "title": "Thunderstruck Daily Play Completionist",
-      "category": "Campaign",
-      "expires": "2026-12-04T18:59",
-      "reward": "100 Thunderstruck Tokens · Thunderstruck Premium Badge",
-      "countHint": 8,
-      "tasks": [
-        {
-          "description": "Complete 10",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Complete the Thunderstruck Daily Play Objective 10 times."
-        },
-        {
-          "description": "Complete 9",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Complete the Thunderstruck Daily Play Objective 9 times."
-        },
-        {
-          "description": "Complete 7",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Complete the Thunderstruck Daily Play Objective 7 times."
-        },
-        {
-          "description": "Complete 5",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Complete the Thunderstruck Daily Play Objective 5 times."
-        },
-        {
-          "description": "Complete 4",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Complete the Thunderstruck Daily Play Objective 4 times."
-        },
-        {
-          "description": "Complete 3",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Complete the Thunderstruck Daily Play Objective 3 times."
-        },
-        {
-          "description": "Complete 2",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Complete the Thunderstruck Daily Play Objective 2 times."
-        },
-        {
-          "description": "Complete 1",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Complete the Thunderstruck Daily Play Objective 1 time."
-        }
-      ],
-      "detailStatus": "complete",
-      "sp": 0,
-      "notes": "Imported from independent FCData. Confirm all restrictions in game."
-    },
-    {
-      "sourceKey": "fcdata:211",
-      "sourceUrl": "https://fcdata.io/objectives/211-storm-chaser/",
-      "title": "Storm Chaser",
-      "category": "Campaign",
-      "expires": "2026-12-04T18:59",
-      "reward": "200 Thunderstruck Tokens · Thunderstruck Premium Badge",
-      "countHint": 7,
-      "tasks": [
-        {
-          "description": "Low Driven",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Score a low driven goal in 15 separate matches in Squad Battles on min. Semi-Pro difficulty (or Rush/Rivals/Champions/Live Events)."
-        },
-        {
-          "description": "Ground Through Balls",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Assist with a ground through ball in 15 separate matches in Squad Battles on min. Semi-Pro difficulty (or Rush/Rivals/Champions/Live Events)."
-        },
-        {
-          "description": "Defensive Class",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Concede less than 3 goals in 10 separate matches in Squad Battles on min. Semi-Pro difficulty (or Rush/Rivals/Champions/Live Events)."
-        },
-        {
-          "description": "Lofted Through Balls",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Assist 25 goals with a lofted through ball in any FUT game mode."
-        },
-        {
-          "description": "Finesses",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Score 25 finesse goals in any FUT game mode."
-        },
-        {
-          "description": "Assister",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Assist 50 goals in any FUT game mode."
-        },
-        {
-          "description": "Score 50",
-          "metric": "goals",
-          "target": 50,
-          "mode": "Any",
-          "rule": "Score 50 goals in any FUT game mode."
-        }
-      ],
-      "detailStatus": "complete",
-      "sp": 0,
-      "notes": "Imported from independent FCData. Confirm all restrictions in game."
-    },
-    {
-      "sourceKey": "fcdata:209",
-      "sourceUrl": "https://fcdata.io/objectives/209-thunderstruck-daily-play/",
-      "title": "Thunderstruck Daily Play",
-      "category": "Campaign",
-      "expires": "2026-12-04T18:59",
-      "reward": "15 Thunderstruck Tokens",
-      "countHint": 3,
-      "tasks": [
-        {
-          "description": "Complete 3 SBCs",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Complete 3 SBCS."
-        },
-        {
-          "description": "Play 3",
-          "metric": "matches",
-          "target": 3,
-          "mode": "Any",
-          "rule": "Play 3 matches in any FUT game mode."
-        },
-        {
-          "description": "Win 1",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Win 1 match in any FUT game mode."
         }
       ],
       "detailStatus": "complete",
@@ -1129,34 +821,146 @@
       "notes": "Imported from independent FCData. Confirm all restrictions in game."
     },
     {
-      "sourceKey": "fcdata:26",
-      "sourceUrl": "https://fcdata.io/objectives/26-first-team-dreams/",
-      "title": "First Team Dreams",
-      "category": "Foundations",
+      "sourceKey": "fcdata:54",
+      "sourceUrl": "https://fcdata.io/objectives/54-squad-battles-mastery/",
+      "title": "Squad Battles Mastery",
+      "category": "Mastery",
       "expires": "2031-10-01T18:59",
-      "reward": "Engine · 81 Keane Lewis-Potter",
+      "reward": "Giant Gold Pack",
       "countHint": 3,
       "tasks": [
         {
-          "description": "Targeted Investments",
+          "description": "Win 100",
           "metric": "custom",
           "target": 1,
-          "mode": "Any",
-          "rule": "Complete 3 Squad Building Challenge groups."
+          "mode": "Squad Battles",
+          "rule": "Win 100 Squad Battles matches on min. Semi-Pro difficulty."
         },
         {
-          "description": "Trading Up",
+          "description": "Win 50",
           "metric": "custom",
           "target": 1,
-          "mode": "Any",
-          "rule": "Complete the Bronze Upgrade Squad Building Challenge group."
+          "mode": "Squad Battles",
+          "rule": "Win 50 Squad Battles matches on min. Semi-Pro difficulty."
         },
         {
-          "description": "Players Come, Players Go",
+          "description": "Win 25",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Squad Battles",
+          "rule": "Win 25 Squad Battles matches on min. Semi-Pro difficulty."
+        }
+      ],
+      "detailStatus": "complete",
+      "sp": 0,
+      "notes": "Imported from independent FCData. Confirm all restrictions in game."
+    },
+    {
+      "sourceKey": "fcdata:59",
+      "sourceUrl": "https://fcdata.io/objectives/59-first-owned-mastery/",
+      "title": "First Owned Mastery",
+      "category": "Mastery",
+      "expires": "2031-10-01T18:59",
+      "reward": "Giant Gold Pack · 10,000 Coins",
+      "countHint": 3,
+      "tasks": [
+        {
+          "description": "First Owned Win 100",
+          "metric": "wins",
+          "target": 100,
+          "mode": "Any",
+          "rule": "Win 100 matches in any FUT game mode with a starting squad of First Owned players."
+        },
+        {
+          "description": "First Owned Win 50",
+          "metric": "wins",
+          "target": 50,
+          "mode": "Any",
+          "rule": "Win 50 matches in any FUT game mode with a starting squad of First Owned players."
+        },
+        {
+          "description": "First Owned Win 25",
+          "metric": "wins",
+          "target": 25,
+          "mode": "Any",
+          "rule": "Win 25 matches in any FUT game mode with a starting squad of First Owned players."
+        }
+      ],
+      "detailStatus": "complete",
+      "sp": 0,
+      "notes": "Imported from independent FCData. Confirm all restrictions in game."
+    },
+    {
+      "sourceKey": "fcdata:48",
+      "sourceUrl": "https://fcdata.io/objectives/48-live-events-milestone/",
+      "title": "Live Events Milestone",
+      "category": "Milestones",
+      "expires": "2031-10-01T18:59",
+      "reward": "1 Of 2 80+ Gold Player Pick",
+      "countHint": 3,
+      "tasks": [
+        {
+          "description": "Play 20",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Live Events",
+          "rule": "Play 20 Live Events matches."
+        },
+        {
+          "description": "Play 10",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Live Events",
+          "rule": "Play 10 Live Events matches."
+        },
+        {
+          "description": "Play 5",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Live Events",
+          "rule": "Play 5 Live Events matches."
+        }
+      ],
+      "detailStatus": "complete",
+      "sp": 0,
+      "notes": "Imported from independent FCData. Confirm all restrictions in game."
+    },
+    {
+      "sourceKey": "fcdata:47",
+      "sourceUrl": "https://fcdata.io/objectives/47-transfer-market-milestone/",
+      "title": "Transfer Market Milestone",
+      "category": "Milestones",
+      "expires": "2031-10-01T18:59",
+      "reward": "Coin Boost",
+      "countHint": 4,
+      "tasks": [
+        {
+          "description": "List 50",
           "metric": "custom",
           "target": 1,
           "mode": "Any",
-          "rule": "Complete the \"Intro to Streamlined SBCs\" Squad Building Challenge group."
+          "rule": "List 50 players on the Transfer Market."
+        },
+        {
+          "description": "List 25",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "List 25 players on the Transfer Market."
+        },
+        {
+          "description": "50 Buy Now",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Buy 50 players using Buy Now on the Transfer Market."
+        },
+        {
+          "description": "25 Buy Now",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Buy 25 players using Buy Now on the Transfer Market."
         }
       ],
       "detailStatus": "complete",
@@ -1227,111 +1031,6 @@
           "target": 1,
           "mode": "Any",
           "rule": "Complete Moments challenges to earn 15 Stars."
-        }
-      ],
-      "detailStatus": "complete",
-      "sp": 0,
-      "notes": "Imported from independent FCData. Confirm all restrictions in game."
-    },
-    {
-      "sourceKey": "fcdata:48",
-      "sourceUrl": "https://fcdata.io/objectives/48-live-events-milestone/",
-      "title": "Live Events Milestone",
-      "category": "Milestones",
-      "expires": "2031-10-01T18:59",
-      "reward": "1 Of 2 80+ Gold Player Pick",
-      "countHint": 3,
-      "tasks": [
-        {
-          "description": "Play 20",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Live Events",
-          "rule": "Play 20 Live Events matches."
-        },
-        {
-          "description": "Play 10",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Live Events",
-          "rule": "Play 10 Live Events matches."
-        },
-        {
-          "description": "Play 5",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Live Events",
-          "rule": "Play 5 Live Events matches."
-        }
-      ],
-      "detailStatus": "complete",
-      "sp": 0,
-      "notes": "Imported from independent FCData. Confirm all restrictions in game."
-    },
-    {
-      "sourceKey": "fcdata:59",
-      "sourceUrl": "https://fcdata.io/objectives/59-first-owned-mastery/",
-      "title": "First Owned Mastery",
-      "category": "Mastery",
-      "expires": "2031-10-01T18:59",
-      "reward": "Giant Gold Pack · 10,000 Coins",
-      "countHint": 3,
-      "tasks": [
-        {
-          "description": "First Owned Win 100",
-          "metric": "wins",
-          "target": 100,
-          "mode": "Any",
-          "rule": "Win 100 matches in any FUT game mode with a starting squad of First Owned players."
-        },
-        {
-          "description": "First Owned Win 50",
-          "metric": "wins",
-          "target": 50,
-          "mode": "Any",
-          "rule": "Win 50 matches in any FUT game mode with a starting squad of First Owned players."
-        },
-        {
-          "description": "First Owned Win 25",
-          "metric": "wins",
-          "target": 25,
-          "mode": "Any",
-          "rule": "Win 25 matches in any FUT game mode with a starting squad of First Owned players."
-        }
-      ],
-      "detailStatus": "complete",
-      "sp": 0,
-      "notes": "Imported from independent FCData. Confirm all restrictions in game."
-    },
-    {
-      "sourceKey": "fcdata:54",
-      "sourceUrl": "https://fcdata.io/objectives/54-squad-battles-mastery/",
-      "title": "Squad Battles Mastery",
-      "category": "Mastery",
-      "expires": "2031-10-01T18:59",
-      "reward": "Giant Gold Pack",
-      "countHint": 3,
-      "tasks": [
-        {
-          "description": "Win 100",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Squad Battles",
-          "rule": "Win 100 Squad Battles matches on min. Semi-Pro difficulty."
-        },
-        {
-          "description": "Win 50",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Squad Battles",
-          "rule": "Win 50 Squad Battles matches on min. Semi-Pro difficulty."
-        },
-        {
-          "description": "Win 25",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Squad Battles",
-          "rule": "Win 25 Squad Battles matches on min. Semi-Pro difficulty."
         }
       ],
       "detailStatus": "complete",
@@ -1563,41 +1262,6 @@
           "target": 1,
           "mode": "Live Events",
           "rule": "Win 25 Live Events matches."
-        }
-      ],
-      "detailStatus": "complete",
-      "sp": 0,
-      "notes": "Imported from independent FCData. Confirm all restrictions in game."
-    },
-    {
-      "sourceKey": "fcdata:28",
-      "sourceUrl": "https://fcdata.io/objectives/28-total-football/",
-      "title": "Total Football",
-      "category": "Foundations",
-      "expires": "2031-10-01T18:59",
-      "reward": "Gold Players Pack · 82 Charalampos Kostoulas",
-      "countHint": 3,
-      "tasks": [
-        {
-          "description": "Complete 'Rising Through the Ranks'",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Fully complete the 'Rising Through the Ranks' Objectives Group."
-        },
-        {
-          "description": "Complete 'First Team Dreams'",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Fully complete the 'First Team Dreams' Objectives Group."
-        },
-        {
-          "description": "Complete 'The Journey Begins'",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Fully complete the 'The Journey Begins' Objectives Group."
         }
       ],
       "detailStatus": "complete",
@@ -1906,41 +1570,34 @@
       "notes": "Imported from independent FCData. Confirm all restrictions in game."
     },
     {
-      "sourceKey": "fcdata:25",
-      "sourceUrl": "https://fcdata.io/objectives/25-the-journey-begins/",
-      "title": "The Journey Begins",
+      "sourceKey": "fcdata:28",
+      "sourceUrl": "https://fcdata.io/objectives/28-total-football/",
+      "title": "Total Football",
       "category": "Foundations",
       "expires": "2031-10-01T18:59",
-      "reward": "3x Premier League Gold Players Pack · Anchor",
-      "countHint": 4,
+      "reward": "Gold Players Pack · 82 Charalampos Kostoulas",
+      "countHint": 3,
       "tasks": [
         {
-          "description": "A Test of Skill",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Live Events",
-          "rule": "Win a PVE Live Events match on min. Semi-Pro difficulty (or PVP Live Events)."
-        },
-        {
-          "description": "Finding the Net",
-          "metric": "goals",
-          "target": 20,
-          "mode": "Any",
-          "rule": "Score 20 goals in any Live Events match (or Rivals/Squad Battles)."
-        },
-        {
-          "description": "Hit the Pitch",
+          "description": "Complete 'Rising Through the Ranks'",
           "metric": "custom",
           "target": 1,
           "mode": "Any",
-          "rule": "Play 7 Live Events matches (or Rivals/Squad Battles)."
+          "rule": "Fully complete the 'Rising Through the Ranks' Objectives Group."
         },
         {
-          "description": "Lace 'em Up",
+          "description": "Complete 'First Team Dreams'",
           "metric": "custom",
           "target": 1,
           "mode": "Any",
-          "rule": "Play any Live Events match (or Rivals/Squad Battles)."
+          "rule": "Fully complete the 'First Team Dreams' Objectives Group."
+        },
+        {
+          "description": "Complete 'The Journey Begins'",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Fully complete the 'The Journey Begins' Objectives Group."
         }
       ],
       "detailStatus": "complete",
@@ -1997,41 +1654,76 @@
       "notes": "Imported from independent FCData. Confirm all restrictions in game."
     },
     {
-      "sourceKey": "fcdata:47",
-      "sourceUrl": "https://fcdata.io/objectives/47-transfer-market-milestone/",
-      "title": "Transfer Market Milestone",
-      "category": "Milestones",
+      "sourceKey": "fcdata:26",
+      "sourceUrl": "https://fcdata.io/objectives/26-first-team-dreams/",
+      "title": "First Team Dreams",
+      "category": "Foundations",
       "expires": "2031-10-01T18:59",
-      "reward": "Coin Boost",
+      "reward": "Engine · 81 Keane Lewis-Potter",
+      "countHint": 3,
+      "tasks": [
+        {
+          "description": "Targeted Investments",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Complete 3 Squad Building Challenge groups."
+        },
+        {
+          "description": "Trading Up",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Complete the Bronze Upgrade Squad Building Challenge group."
+        },
+        {
+          "description": "Players Come, Players Go",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Complete the \"Intro to Streamlined SBCs\" Squad Building Challenge group."
+        }
+      ],
+      "detailStatus": "complete",
+      "sp": 0,
+      "notes": "Imported from independent FCData. Confirm all restrictions in game."
+    },
+    {
+      "sourceKey": "fcdata:25",
+      "sourceUrl": "https://fcdata.io/objectives/25-the-journey-begins/",
+      "title": "The Journey Begins",
+      "category": "Foundations",
+      "expires": "2031-10-01T18:59",
+      "reward": "3x Premier League Gold Players Pack · Anchor",
       "countHint": 4,
       "tasks": [
         {
-          "description": "List 50",
+          "description": "A Test of Skill",
           "metric": "custom",
           "target": 1,
-          "mode": "Any",
-          "rule": "List 50 players on the Transfer Market."
+          "mode": "Live Events",
+          "rule": "Win a PVE Live Events match on min. Semi-Pro difficulty (or PVP Live Events)."
         },
         {
-          "description": "List 25",
-          "metric": "custom",
-          "target": 1,
+          "description": "Finding the Net",
+          "metric": "goals",
+          "target": 20,
           "mode": "Any",
-          "rule": "List 25 players on the Transfer Market."
+          "rule": "Score 20 goals in any Live Events match (or Rivals/Squad Battles)."
         },
         {
-          "description": "50 Buy Now",
+          "description": "Hit the Pitch",
           "metric": "custom",
           "target": 1,
           "mode": "Any",
-          "rule": "Buy 50 players using Buy Now on the Transfer Market."
+          "rule": "Play 7 Live Events matches (or Rivals/Squad Battles)."
         },
         {
-          "description": "25 Buy Now",
+          "description": "Lace 'em Up",
           "metric": "custom",
           "target": 1,
           "mode": "Any",
-          "rule": "Buy 25 players using Buy Now on the Transfer Market."
+          "rule": "Play any Live Events match (or Rivals/Squad Battles)."
         }
       ],
       "detailStatus": "complete",
