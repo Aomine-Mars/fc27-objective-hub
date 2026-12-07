@@ -2,12 +2,12 @@
   "version": 2,
   "source": "FCData public objective pages",
   "sourceUrl": "https://fcdata.io/objectives",
-  "updatedAt": "2026-12-06T22:48:06.907916+00:00",
+  "updatedAt": "2026-12-07T08:21:49.269052+00:00",
   "sourceMode": "SCHEDULED STATIC UPDATE",
   "live": false,
   "totalFound": 42,
   "reportedActive": 42,
-  "detailCount": 42,
+  "detailCount": 39,
   "skipped": 0,
   "coverage": "complete",
   "warnings": [
@@ -648,9 +648,9 @@
           "rule": "Win 1 match in any Football Ultimate Team game mode while using at least 3 Manchester City players from the Premier League."
         }
       ],
-      "detailStatus": "complete",
+      "detailStatus": "cached-previous",
       "sp": 0,
-      "notes": "Imported from independent FCData. Confirm all restrictions in game."
+      "notes": "Task details from previous successful refresh. Verify in game."
     },
     {
       "sourceKey": "fcdata:208",
@@ -739,9 +739,9 @@
           "rule": "Achieve D Rank in the Hall of FUT: Unleashed Gallery Set."
         }
       ],
-      "detailStatus": "complete",
+      "detailStatus": "cached-previous",
       "sp": 0,
-      "notes": "Imported from independent FCData. Confirm all restrictions in game."
+      "notes": "Task details from previous successful refresh. Verify in game."
     },
     {
       "sourceKey": "fcdata:123",
@@ -809,9 +809,9 @@
           "rule": "Play a match in any FUT game mode."
         }
       ],
-      "detailStatus": "complete",
+      "detailStatus": "cached-previous",
       "sp": 0,
-      "notes": "Imported from independent FCData. Confirm all restrictions in game."
+      "notes": "Task details from previous successful refresh. Verify in game."
     },
     {
       "sourceKey": "fcdata:98",
