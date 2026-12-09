@@ -2,12 +2,12 @@
   "version": 2,
   "source": "FCData public objective pages",
   "sourceUrl": "https://fcdata.io/objectives",
-  "updatedAt": "2026-12-08T15:33:28.425244+00:00",
+  "updatedAt": "2026-12-09T01:52:42.282514+00:00",
   "sourceMode": "SCHEDULED STATIC UPDATE",
   "live": false,
-  "totalFound": 42,
-  "reportedActive": 42,
-  "detailCount": 42,
+  "totalFound": 41,
+  "reportedActive": 41,
+  "detailCount": 41,
   "skipped": 0,
   "coverage": "complete",
   "warnings": [
@@ -58,27 +58,6 @@
           "target": 5,
           "mode": "Any",
           "rule": "Score 5 goals using PL players in any Football Ultimate Team game mode."
-        }
-      ],
-      "detailStatus": "complete",
-      "sp": 0,
-      "notes": "Imported from independent FCData. Confirm all restrictions in game."
-    },
-    {
-      "sourceKey": "fcdata:273",
-      "sourceUrl": "https://fcdata.io/objectives/273-play-3/",
-      "title": "Play 3",
-      "category": "Campaign",
-      "expires": "2027-01-14T08:59",
-      "reward": "4x 85+ Gold Players Pack · 250 PL Barclaysmen Tokens",
-      "countHint": 1,
-      "tasks": [
-        {
-          "description": "Play 3",
-          "metric": "matches",
-          "target": 3,
-          "mode": "Any",
-          "rule": "Play 3 matches in any FUT game mode."
         }
       ],
       "detailStatus": "complete",
@@ -163,6 +142,27 @@
           "target": 1,
           "mode": "Any",
           "rule": "Score 1 goal in the Ultimate Gauntlet 5."
+        }
+      ],
+      "detailStatus": "complete",
+      "sp": 0,
+      "notes": "Imported from independent FCData. Confirm all restrictions in game."
+    },
+    {
+      "sourceKey": "fcdata:273",
+      "sourceUrl": "https://fcdata.io/objectives/273-play-3/",
+      "title": "Play 3",
+      "category": "Campaign",
+      "expires": "2027-01-14T08:59",
+      "reward": "4x 85+ Gold Players Pack · 250 PL Barclaysmen Tokens",
+      "countHint": 1,
+      "tasks": [
+        {
+          "description": "Play 3",
+          "metric": "matches",
+          "target": 3,
+          "mode": "Any",
+          "rule": "Play 3 matches in any FUT game mode."
         }
       ],
       "detailStatus": "complete",
@@ -492,48 +492,6 @@
           "target": 3,
           "mode": "Any",
           "rule": "Score 3 goals in any Football Ultimate Team game mode using players from the Premier League."
-        }
-      ],
-      "detailStatus": "complete",
-      "sp": 0,
-      "notes": "Imported from independent FCData. Confirm all restrictions in game."
-    },
-    {
-      "sourceKey": "fcdata:206",
-      "sourceUrl": "https://fcdata.io/objectives/206-fc-pro-open-matchday-1-and-2/",
-      "title": "FC Pro Open Matchday 1&2",
-      "category": "FC Pro",
-      "expires": "2026-12-08T18:59",
-      "reward": "3x 84+ Gold Players Pack",
-      "countHint": 4,
-      "tasks": [
-        {
-          "description": "Matchday 2",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Watch the FC Pro Open Matchday 2 broadcast for at least 60 minutes. Broadcast will go live on December 1 at 18:00 UTC until 22:00 UTC."
-        },
-        {
-          "description": "Matchday 2",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Watch the FC Pro Open Matchday 2 broadcast for at least 15 minutes. Broadcast will go live on December 1 at 18:00 UTC until 22:00 UTC."
-        },
-        {
-          "description": "Matchday 1",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Watch the FC Pro Open Matchday 1 broadcast for at least 60 minutes. Broadcast will go live on November 30 at 18:00 UTC until 22:00 UTC."
-        },
-        {
-          "description": "Matchday 1",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Watch the FC Pro Open Matchday 1 broadcast for at least 15 minutes. Broadcast will go live on November 30 at 18:00 UTC until 22:00 UTC."
         }
       ],
       "detailStatus": "complete",
