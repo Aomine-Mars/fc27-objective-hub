@@ -2,12 +2,12 @@
   "version": 2,
   "source": "FCData public objective pages",
   "sourceUrl": "https://fcdata.io/objectives",
-  "updatedAt": "2026-12-12T01:34:19.692618+00:00",
+  "updatedAt": "2026-12-12T19:43:32.057715+00:00",
   "sourceMode": "SCHEDULED STATIC UPDATE",
   "live": false,
-  "totalFound": 44,
-  "reportedActive": 44,
-  "detailCount": 44,
+  "totalFound": 45,
+  "reportedActive": 45,
+  "detailCount": 45,
   "skipped": 0,
   "coverage": "complete",
   "warnings": [
@@ -15,6 +15,181 @@
     "Scheduled snapshot; manual progress only."
   ],
   "groups": [
+    {
+      "sourceKey": "fcdata:293",
+      "sourceUrl": "https://fcdata.io/objectives/293-fc-pro-open-matchday-5-and-6/",
+      "title": "FC Pro Open: Matchday 5 & 6",
+      "category": "FC Pro",
+      "expires": "2026-12-28T18:59",
+      "reward": "3x 84+ Gold Players Pack",
+      "countHint": 4,
+      "tasks": [
+        {
+          "description": "Matchday 6",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Watch the FC Pro Open Matchday 6 broadcast for at least 60 minutes. Broadcast will go live on December 21 at 18:00 UTC until 22:00 UTC."
+        },
+        {
+          "description": "Matchday 6",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Watch the FC Pro Open Matchday 6 broadcast for at least 15 minutes. Broadcast will go live on December 21 at 18:00 UTC until 22:00 UTC."
+        },
+        {
+          "description": "Matchday 5",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Watch the FC Pro Open Matchday 5 broadcast for at least 60 minutes. Broadcast will go live on December 14 at 18:00 UTC until 22:00 UTC."
+        },
+        {
+          "description": "Matchday 5",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Watch the FC Pro Open Matchday 5 broadcast for at least 15 minutes. Broadcast will go live on December 14 at 18:00 UTC until 22:00 UTC."
+        }
+      ],
+      "detailStatus": "complete",
+      "sp": 0,
+      "notes": "Imported from independent FCData. Confirm all restrictions in game."
+    },
+    {
+      "sourceKey": "fcdata:288",
+      "sourceUrl": "https://fcdata.io/objectives/288-uefa-eeuros/",
+      "title": "UEFA eEuros",
+      "category": "FC Pro",
+      "expires": "2026-12-19T18:59",
+      "reward": "5x 83+ Gold Players Pack",
+      "countHint": 2,
+      "tasks": [
+        {
+          "description": "Watch for 60",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Watch the UEFA eEuros Broadcast for at least 60 minutes. Broadcast will go live on December 12 at 17:00 UTC until 21:30 UTC."
+        },
+        {
+          "description": "Watch for 15",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Watch the UEFA eEuros Broadcast for at least 15 minutes. Broadcast will go live on December 12 at 17:00 UTC until 21:30 UTC."
+        }
+      ],
+      "detailStatus": "complete",
+      "sp": 0,
+      "notes": "Imported from independent FCData. Confirm all restrictions in game."
+    },
+    {
+      "sourceKey": "fcdata:271",
+      "sourceUrl": "https://fcdata.io/objectives/271-festive-knockout/",
+      "title": "Festive Knockout",
+      "category": "Campaign",
+      "expires": "2026-12-18T18:59",
+      "reward": "87 Justin Kluivert",
+      "countHint": 7,
+      "tasks": [
+        {
+          "description": "Score in 10",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Score at least 1 goal in 10 separate matches in the Festive Knockout Tournament."
+        },
+        {
+          "description": "Score in 8",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Score at least 1 goal in 8 separate matches in the Festive Knockout Tournament."
+        },
+        {
+          "description": "Score in 6",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Score at least 1 goal in 6 separate matches in the Festive Knockout Tournament."
+        },
+        {
+          "description": "Score in 4",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Score at least 1 goal in 4 separate matches in the Festive Knockout Tournament."
+        },
+        {
+          "description": "Score 2",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Score at least 2 goals in one match in the Festive Knockout Tournament."
+        },
+        {
+          "description": "Play 5",
+          "metric": "matches",
+          "target": 5,
+          "mode": "Any",
+          "rule": "Play 5 matches in the Festive Knockout Tournament."
+        },
+        {
+          "description": "Play 1",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Play 1 match in the Festive Knockout Tournament."
+        }
+      ],
+      "detailStatus": "complete",
+      "sp": 0,
+      "notes": "Imported from independent FCData. Confirm all restrictions in game."
+    },
+    {
+      "sourceKey": "fcdata:279",
+      "sourceUrl": "https://fcdata.io/objectives/279-festive-knockout-bonus-obj/",
+      "title": "Festive Knockout Bonus Obj",
+      "category": "Campaign",
+      "expires": "2026-12-18T18:59",
+      "reward": "3x 86+ Gold Players Pack",
+      "countHint": 4,
+      "tasks": [
+        {
+          "description": "Win Tournament twice",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Win the Festive Knockout Tournament twice."
+        },
+        {
+          "description": "Win Tournament",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Win the Festive Knockout Tournament."
+        },
+        {
+          "description": "Win the QF",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Win the QF in the Festive Knockout Tournament."
+        },
+        {
+          "description": "Win 3",
+          "metric": "wins",
+          "target": 3,
+          "mode": "Any",
+          "rule": "Win 3 matches in the Festive Knockout Tournament."
+        }
+      ],
+      "detailStatus": "complete",
+      "sp": 0,
+      "notes": "Imported from independent FCData. Confirm all restrictions in game."
+    },
     {
       "sourceKey": "fcdata:283",
       "sourceUrl": "https://fcdata.io/objectives/283-rivals-across-europe-objective/",
@@ -86,6 +261,76 @@
       "notes": "Imported from independent FCData. Confirm all restrictions in game."
     },
     {
+      "sourceKey": "fcdata:251",
+      "sourceUrl": "https://fcdata.io/objectives/251-fc-pro-open-cup-2/",
+      "title": "FC Pro Open Cup 2",
+      "category": "FC Pro",
+      "expires": "2026-12-23T18:59",
+      "reward": "FC Pro Competitor Badge",
+      "countHint": 2,
+      "tasks": [
+        {
+          "description": "Compete",
+          "metric": "matches",
+          "target": 5,
+          "mode": "Any",
+          "rule": "Play 5 matches in the FC Pro Open Cup 2."
+        },
+        {
+          "description": "Reach Division 5 Rivals",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Reach Division 5 in Rivals to qualify for the FC Pro Open Cup 2."
+        }
+      ],
+      "detailStatus": "complete",
+      "sp": 0,
+      "notes": "Imported from independent FCData. Confirm all restrictions in game."
+    },
+    {
+      "sourceKey": "fcdata:295",
+      "sourceUrl": "https://fcdata.io/objectives/295-liga-bbva-mx-homegrown/",
+      "title": "Liga BBVA MX - Homegrown",
+      "category": "Campaign",
+      "expires": "2026-12-18T18:59",
+      "reward": "1 of 3 Liga BBVA MX Player Pick · Award",
+      "countHint": 4,
+      "tasks": [
+        {
+          "description": "Unstoppable",
+          "metric": "wins",
+          "target": 5,
+          "mode": "Any",
+          "rule": "Win 5 matches with min. 3 Liga BBVA MX players in your starting 11."
+        },
+        {
+          "description": "Perfection",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Keep a clean sheet for 2 matches with a player from Mexico in your starting 11."
+        },
+        {
+          "description": "Playmaker",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Assist 10 goals with min. 5 Liga BBVA MX players in your starting 11."
+        },
+        {
+          "description": "Goal Machine",
+          "metric": "goals",
+          "target": 15,
+          "mode": "Any",
+          "rule": "Score 15 goals in any FUT game mode with min. 5 Liga BBVA MX players in your starting 11."
+        }
+      ],
+      "detailStatus": "complete",
+      "sp": 0,
+      "notes": "Imported from independent FCData. Confirm all restrictions in game."
+    },
+    {
       "sourceKey": "fcdata:297",
       "sourceUrl": "https://fcdata.io/objectives/297-liga-bbva-mx-global-stage/",
       "title": "Liga BBVA MX - Global Stage",
@@ -142,160 +387,76 @@
       "notes": "Imported from independent FCData. Confirm all restrictions in game."
     },
     {
-      "sourceKey": "fcdata:271",
-      "sourceUrl": "https://fcdata.io/objectives/271-festive-knockout/",
-      "title": "Festive Knockout",
-      "category": "Campaign",
-      "expires": "2026-12-18T18:59",
-      "reward": "87 Justin Kluivert",
-      "countHint": 7,
+      "sourceKey": "fcdata:213",
+      "sourceUrl": "https://fcdata.io/objectives/213-weekly-rush-points/",
+      "title": "Weekly Rush Points",
+      "category": "Weekly",
+      "expires": "2026-12-17T18:59",
+      "reward": "100 PL Barclaysmen Tokens",
+      "countHint": 5,
       "tasks": [
         {
-          "description": "Score in 10",
+          "description": "35,000 Rush Points",
           "metric": "custom",
           "target": 1,
-          "mode": "Any",
-          "rule": "Score at least 1 goal in 10 separate matches in the Festive Knockout Tournament."
+          "mode": "Rush",
+          "rule": "Earn 35,000 points by completing bonuses in Rush."
         },
         {
-          "description": "Score in 8",
+          "description": "25,000 Rush Points",
           "metric": "custom",
           "target": 1,
-          "mode": "Any",
-          "rule": "Score at least 1 goal in 8 separate matches in the Festive Knockout Tournament."
+          "mode": "Rush",
+          "rule": "Earn 25,000 points by completing bonuses in Rush."
         },
         {
-          "description": "Score in 6",
+          "description": "20,000 Rush Points",
           "metric": "custom",
           "target": 1,
-          "mode": "Any",
-          "rule": "Score at least 1 goal in 6 separate matches in the Festive Knockout Tournament."
+          "mode": "Rush",
+          "rule": "Earn 20,000 points by completing bonuses in Rush."
         },
         {
-          "description": "Score in 4",
+          "description": "10,000 Rush Points",
           "metric": "custom",
           "target": 1,
-          "mode": "Any",
-          "rule": "Score at least 1 goal in 4 separate matches in the Festive Knockout Tournament."
+          "mode": "Rush",
+          "rule": "Earn 10,000 points by completing bonuses in Rush."
         },
         {
-          "description": "Score 2",
+          "description": "2,500 Rush Points",
           "metric": "custom",
           "target": 1,
-          "mode": "Any",
-          "rule": "Score at least 2 goals in one match in the Festive Knockout Tournament."
-        },
-        {
-          "description": "Play 5",
-          "metric": "matches",
-          "target": 5,
-          "mode": "Any",
-          "rule": "Play 5 matches in the Festive Knockout Tournament."
-        },
+          "mode": "Rush",
+          "rule": "Earn 2,500 points by completing bonuses in Rush."
+        }
+      ],
+      "detailStatus": "complete",
+      "sp": 0,
+      "notes": "Imported from independent FCData. Confirm all restrictions in game."
+    },
+    {
+      "sourceKey": "fcdata:221",
+      "sourceUrl": "https://fcdata.io/objectives/221-daily-objectives/",
+      "title": "Daily Objectives",
+      "category": "Daily",
+      "expires": "2026-12-17T18:59",
+      "reward": "10",
+      "countHint": 2,
+      "tasks": [
         {
           "description": "Play 1",
           "metric": "custom",
           "target": 1,
           "mode": "Any",
-          "rule": "Play 1 match in the Festive Knockout Tournament."
-        }
-      ],
-      "detailStatus": "complete",
-      "sp": 0,
-      "notes": "Imported from independent FCData. Confirm all restrictions in game."
-    },
-    {
-      "sourceKey": "fcdata:251",
-      "sourceUrl": "https://fcdata.io/objectives/251-fc-pro-open-cup-2/",
-      "title": "FC Pro Open Cup 2",
-      "category": "FC Pro",
-      "expires": "2026-12-23T18:59",
-      "reward": "FC Pro Competitor Badge",
-      "countHint": 2,
-      "tasks": [
-        {
-          "description": "Compete",
-          "metric": "matches",
-          "target": 5,
-          "mode": "Any",
-          "rule": "Play 5 matches in the FC Pro Open Cup 2."
+          "rule": "Play 1 match in any FUT game mode."
         },
         {
-          "description": "Reach Division 5 Rivals",
-          "metric": "custom",
-          "target": 1,
+          "description": "Scoring Success",
+          "metric": "goals",
+          "target": 2,
           "mode": "Any",
-          "rule": "Reach Division 5 in Rivals to qualify for the FC Pro Open Cup 2."
-        }
-      ],
-      "detailStatus": "complete",
-      "sp": 0,
-      "notes": "Imported from independent FCData. Confirm all restrictions in game."
-    },
-    {
-      "sourceKey": "fcdata:288",
-      "sourceUrl": "https://fcdata.io/objectives/288-uefa-eeuros/",
-      "title": "UEFA eEuros",
-      "category": "FC Pro",
-      "expires": "2026-12-19T18:59",
-      "reward": "5x 83+ Gold Players Pack",
-      "countHint": 2,
-      "tasks": [
-        {
-          "description": "Watch for 60",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Watch the UEFA eEuros Broadcast for at least 60 minutes. Broadcast will go live on December 12 at 17:00 UTC until 21:30 UTC."
-        },
-        {
-          "description": "Watch for 15",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Watch the UEFA eEuros Broadcast for at least 15 minutes. Broadcast will go live on December 12 at 17:00 UTC until 21:30 UTC."
-        }
-      ],
-      "detailStatus": "complete",
-      "sp": 0,
-      "notes": "Imported from independent FCData. Confirm all restrictions in game."
-    },
-    {
-      "sourceKey": "fcdata:279",
-      "sourceUrl": "https://fcdata.io/objectives/279-festive-knockout-bonus-obj/",
-      "title": "Festive Knockout Bonus Obj",
-      "category": "Campaign",
-      "expires": "2026-12-18T18:59",
-      "reward": "3x 86+ Gold Players Pack",
-      "countHint": 4,
-      "tasks": [
-        {
-          "description": "Win Tournament twice",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Win the Festive Knockout Tournament twice."
-        },
-        {
-          "description": "Win Tournament",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Win the Festive Knockout Tournament."
-        },
-        {
-          "description": "Win the QF",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Win the QF in the Festive Knockout Tournament."
-        },
-        {
-          "description": "Win 3",
-          "metric": "wins",
-          "target": 3,
-          "mode": "Any",
-          "rule": "Win 3 matches in the Festive Knockout Tournament."
+          "rule": "Score 2 goals in any FUT game mode."
         }
       ],
       "detailStatus": "complete",
@@ -387,132 +548,6 @@
       "notes": "Imported from independent FCData. Confirm all restrictions in game."
     },
     {
-      "sourceKey": "fcdata:213",
-      "sourceUrl": "https://fcdata.io/objectives/213-weekly-rush-points/",
-      "title": "Weekly Rush Points",
-      "category": "Weekly",
-      "expires": "2026-12-17T18:59",
-      "reward": "100 PL Barclaysmen Tokens",
-      "countHint": 5,
-      "tasks": [
-        {
-          "description": "35,000 Rush Points",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Rush",
-          "rule": "Earn 35,000 points by completing bonuses in Rush."
-        },
-        {
-          "description": "25,000 Rush Points",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Rush",
-          "rule": "Earn 25,000 points by completing bonuses in Rush."
-        },
-        {
-          "description": "20,000 Rush Points",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Rush",
-          "rule": "Earn 20,000 points by completing bonuses in Rush."
-        },
-        {
-          "description": "10,000 Rush Points",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Rush",
-          "rule": "Earn 10,000 points by completing bonuses in Rush."
-        },
-        {
-          "description": "2,500 Rush Points",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Rush",
-          "rule": "Earn 2,500 points by completing bonuses in Rush."
-        }
-      ],
-      "detailStatus": "complete",
-      "sp": 0,
-      "notes": "Imported from independent FCData. Confirm all restrictions in game."
-    },
-    {
-      "sourceKey": "fcdata:221",
-      "sourceUrl": "https://fcdata.io/objectives/221-daily-objectives/",
-      "title": "Daily Objectives",
-      "category": "Daily",
-      "expires": "2026-12-17T18:59",
-      "reward": "10",
-      "countHint": 2,
-      "tasks": [
-        {
-          "description": "Play 1",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Play 1 match in any FUT game mode."
-        },
-        {
-          "description": "Scoring Success",
-          "metric": "goals",
-          "target": 2,
-          "mode": "Any",
-          "rule": "Score 2 goals in any FUT game mode."
-        }
-      ],
-      "detailStatus": "complete",
-      "sp": 0,
-      "notes": "Imported from independent FCData. Confirm all restrictions in game."
-    },
-    {
-      "sourceKey": "fcdata:267",
-      "sourceUrl": "https://fcdata.io/objectives/267-premier-league-showcase/",
-      "title": "Premier League Showcase",
-      "category": "Campaign",
-      "expires": "2026-12-12T18:59",
-      "reward": "PL Barclaysmen Premium Badge · 150 PL Barclaysmen Tokens",
-      "countHint": 5,
-      "tasks": [
-        {
-          "description": "Win 8",
-          "metric": "wins",
-          "target": 8,
-          "mode": "Any",
-          "rule": "Win 8 matches in any FUT game mode while having min. 7 PL players in your starting 11."
-        },
-        {
-          "description": "Play 15",
-          "metric": "matches",
-          "target": 15,
-          "mode": "Any",
-          "rule": "Play 15 matches in any FUT game mode while having min. 7 PL players in your starting 11."
-        },
-        {
-          "description": "Premier 10",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Score at least 1 goal per match using PL players in 10 separate matches in any Football Ultimate Team game mode."
-        },
-        {
-          "description": "Score 25",
-          "metric": "goals",
-          "target": 25,
-          "mode": "Any",
-          "rule": "Score 25 goals using PL players in any Football Ultimate Team game mode."
-        },
-        {
-          "description": "Score 5",
-          "metric": "goals",
-          "target": 5,
-          "mode": "Any",
-          "rule": "Score 5 goals using PL players in any Football Ultimate Team game mode."
-        }
-      ],
-      "detailStatus": "complete",
-      "sp": 0,
-      "notes": "Imported from independent FCData. Confirm all restrictions in game."
-    },
-    {
       "sourceKey": "fcdata:273",
       "sourceUrl": "https://fcdata.io/objectives/273-play-3/",
       "title": "Play 3",
@@ -569,6 +604,41 @@
           "target": 3,
           "mode": "Any",
           "rule": "Play 3 matches in Squad Battles on min. Semi-Pro difficulty (or Rush/Rivals/Champions/Live Events)."
+        }
+      ],
+      "detailStatus": "complete",
+      "sp": 0,
+      "notes": "Imported from independent FCData. Confirm all restrictions in game."
+    },
+    {
+      "sourceKey": "fcdata:264",
+      "sourceUrl": "https://fcdata.io/objectives/264-london-blues/",
+      "title": "London Blues",
+      "category": "Season",
+      "expires": "2027-01-14T08:59",
+      "reward": "88 Frank Lampard (loan) · 300 PL Barclaysmen Tokens",
+      "countHint": 3,
+      "tasks": [
+        {
+          "description": "POTY",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Assist at least 2 goals in the PL Barclaysmen Live Event with a through ball using a player from England."
+        },
+        {
+          "description": "Champions",
+          "metric": "matches",
+          "target": 10,
+          "mode": "Champions",
+          "rule": "Play 10 matches in the PL Barclaysmen Live Event with min. 1 Men’s Chelsea player in your starting 11."
+        },
+        {
+          "description": "Golden Boot",
+          "metric": "goals",
+          "target": 5,
+          "mode": "Any",
+          "rule": "Score 5 goals in the PL Barclaysmen Live Event with a player from France."
         }
       ],
       "detailStatus": "complete",
@@ -653,41 +723,6 @@
           "target": 1,
           "mode": "Any",
           "rule": "Reach 17,500 Points in the Premier League Barclaysmen Live Event."
-        }
-      ],
-      "detailStatus": "complete",
-      "sp": 0,
-      "notes": "Imported from independent FCData. Confirm all restrictions in game."
-    },
-    {
-      "sourceKey": "fcdata:264",
-      "sourceUrl": "https://fcdata.io/objectives/264-london-blues/",
-      "title": "London Blues",
-      "category": "Season",
-      "expires": "2027-01-14T08:59",
-      "reward": "88 Frank Lampard (loan) · 300 PL Barclaysmen Tokens",
-      "countHint": 3,
-      "tasks": [
-        {
-          "description": "POTY",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Assist at least 2 goals in the PL Barclaysmen Live Event with a through ball using a player from England."
-        },
-        {
-          "description": "Champions",
-          "metric": "matches",
-          "target": 10,
-          "mode": "Champions",
-          "rule": "Play 10 matches in the PL Barclaysmen Live Event with min. 1 Men’s Chelsea player in your starting 11."
-        },
-        {
-          "description": "Golden Boot",
-          "metric": "goals",
-          "target": 5,
-          "mode": "Any",
-          "rule": "Score 5 goals in the PL Barclaysmen Live Event with a player from France."
         }
       ],
       "detailStatus": "complete",
@@ -1262,41 +1297,6 @@
       "notes": "Imported from independent FCData. Confirm all restrictions in game."
     },
     {
-      "sourceKey": "fcdata:28",
-      "sourceUrl": "https://fcdata.io/objectives/28-total-football/",
-      "title": "Total Football",
-      "category": "Foundations",
-      "expires": "2031-10-01T18:59",
-      "reward": "Gold Players Pack · 82 Charalampos Kostoulas",
-      "countHint": 3,
-      "tasks": [
-        {
-          "description": "Complete 'Rising Through the Ranks'",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Fully complete the 'Rising Through the Ranks' Objectives Group."
-        },
-        {
-          "description": "Complete 'First Team Dreams'",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Fully complete the 'First Team Dreams' Objectives Group."
-        },
-        {
-          "description": "Complete 'The Journey Begins'",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Fully complete the 'The Journey Begins' Objectives Group."
-        }
-      ],
-      "detailStatus": "complete",
-      "sp": 0,
-      "notes": "Imported from independent FCData. Confirm all restrictions in game."
-    },
-    {
       "sourceKey": "fcdata:52",
       "sourceUrl": "https://fcdata.io/objectives/52-champions-mastery/",
       "title": "Champions Mastery",
@@ -1619,6 +1619,41 @@
       "notes": "Imported from independent FCData. Confirm all restrictions in game."
     },
     {
+      "sourceKey": "fcdata:42",
+      "sourceUrl": "https://fcdata.io/objectives/42-squad-battles-milestone/",
+      "title": "Squad Battles Milestone",
+      "category": "Milestones",
+      "expires": "2031-10-01T18:59",
+      "reward": "Large Gold Pack",
+      "countHint": 3,
+      "tasks": [
+        {
+          "description": "Play 15",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Squad Battles",
+          "rule": "Play 15 Squad Battles Matches on any difficulty."
+        },
+        {
+          "description": "Play 10",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Squad Battles",
+          "rule": "Play 10 Squad Battles Matches on any difficulty."
+        },
+        {
+          "description": "Play 5",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Squad Battles",
+          "rule": "Play 5 Squad Battles Matches on any difficulty."
+        }
+      ],
+      "detailStatus": "complete",
+      "sp": 0,
+      "notes": "Imported from independent FCData. Confirm all restrictions in game."
+    },
+    {
       "sourceKey": "fcdata:25",
       "sourceUrl": "https://fcdata.io/objectives/25-the-journey-begins/",
       "title": "The Journey Begins",
@@ -1654,41 +1689,6 @@
           "target": 1,
           "mode": "Any",
           "rule": "Play any Live Events match (or Rivals/Squad Battles)."
-        }
-      ],
-      "detailStatus": "complete",
-      "sp": 0,
-      "notes": "Imported from independent FCData. Confirm all restrictions in game."
-    },
-    {
-      "sourceKey": "fcdata:42",
-      "sourceUrl": "https://fcdata.io/objectives/42-squad-battles-milestone/",
-      "title": "Squad Battles Milestone",
-      "category": "Milestones",
-      "expires": "2031-10-01T18:59",
-      "reward": "Large Gold Pack",
-      "countHint": 3,
-      "tasks": [
-        {
-          "description": "Play 15",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Squad Battles",
-          "rule": "Play 15 Squad Battles Matches on any difficulty."
-        },
-        {
-          "description": "Play 10",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Squad Battles",
-          "rule": "Play 10 Squad Battles Matches on any difficulty."
-        },
-        {
-          "description": "Play 5",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Squad Battles",
-          "rule": "Play 5 Squad Battles Matches on any difficulty."
         }
       ],
       "detailStatus": "complete",
@@ -1738,6 +1738,41 @@
           "target": 1,
           "mode": "Any",
           "rule": "Reach Gallery Level 5."
+        }
+      ],
+      "detailStatus": "complete",
+      "sp": 0,
+      "notes": "Imported from independent FCData. Confirm all restrictions in game."
+    },
+    {
+      "sourceKey": "fcdata:28",
+      "sourceUrl": "https://fcdata.io/objectives/28-total-football/",
+      "title": "Total Football",
+      "category": "Foundations",
+      "expires": "2031-10-01T18:59",
+      "reward": "Gold Players Pack · 82 Charalampos Kostoulas",
+      "countHint": 3,
+      "tasks": [
+        {
+          "description": "Complete 'Rising Through the Ranks'",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Fully complete the 'Rising Through the Ranks' Objectives Group."
+        },
+        {
+          "description": "Complete 'First Team Dreams'",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Fully complete the 'First Team Dreams' Objectives Group."
+        },
+        {
+          "description": "Complete 'The Journey Begins'",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Fully complete the 'The Journey Begins' Objectives Group."
         }
       ],
       "detailStatus": "complete",
