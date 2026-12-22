@@ -2,7 +2,7 @@
   "version": 2,
   "source": "FCData public objective pages",
   "sourceUrl": "https://fcdata.io/objectives",
-  "updatedAt": "2026-12-22T02:10:51.811697+00:00",
+  "updatedAt": "2026-12-22T11:41:20.046056+00:00",
   "sourceMode": "SCHEDULED STATIC UPDATE",
   "live": false,
   "totalFound": 48,
@@ -58,34 +58,69 @@
       "notes": "Imported from independent FCData. Confirm all restrictions in game."
     },
     {
-      "sourceKey": "fcdata:285",
-      "sourceUrl": "https://fcdata.io/objectives/285-winter-wonderland-league-bonus-objective/",
-      "title": "Winter Wonderland League Bonus Objective",
+      "sourceKey": "fcdata:284",
+      "sourceUrl": "https://fcdata.io/objectives/284-winter-wonderland-league-objective/",
+      "title": "Winter Wonderland League Objective",
       "category": "Campaign",
       "expires": "2026-12-25T18:59",
-      "reward": "Winter Wildcards Guarantee Pack",
-      "countHint": 4,
+      "reward": "89 Pablo Aimar · 250 PL Barclaysmen Tokens",
+      "countHint": 9,
       "tasks": [
+        {
+          "description": "Score in 14",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Score in 14 separate matches in the Winter Wonderland League."
+        },
+        {
+          "description": "Score in 12",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Score in 12 separate matches in the Winter Wonderland League."
+        },
+        {
+          "description": "Win 9",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Win 9 separate matches in the Winter Wonderland League."
+        },
         {
           "description": "Score in 8",
           "metric": "custom",
           "target": 1,
           "mode": "Any",
-          "rule": "Score in 8 separate matches in the Winter Wonderland League while having min. 1 Winter Wildcards in your starting XI."
+          "rule": "Score in 8 separate matches in the Winter Wonderland League."
+        },
+        {
+          "description": "Win 7",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Win 7 separate matches in the Winter Wonderland League."
         },
         {
           "description": "Score in 6",
           "metric": "custom",
           "target": 1,
           "mode": "Any",
-          "rule": "Score in 6 separate matches in the Winter Wonderland League while having min. 1 Winter Wildcards in your Starting XI."
+          "rule": "Score in 6 separate matches in the Winter Wonderland League."
+        },
+        {
+          "description": "Win 5",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Win 5 separate matches in the Winter Wonderland League."
         },
         {
           "description": "Score in 3",
           "metric": "custom",
           "target": 1,
           "mode": "Any",
-          "rule": "Score in 3 separate matches in the Winter Wonderland League while having min. 1 Winter Wildcards in your starting XI."
+          "rule": "Score in 3 separate matches in the Winter Wonderland League."
         },
         {
           "description": "Score 1",
@@ -387,6 +422,48 @@
       "notes": "Imported from independent FCData. Confirm all restrictions in game."
     },
     {
+      "sourceKey": "fcdata:285",
+      "sourceUrl": "https://fcdata.io/objectives/285-winter-wonderland-league-bonus-objective/",
+      "title": "Winter Wonderland League Bonus Objective",
+      "category": "Campaign",
+      "expires": "2026-12-25T18:59",
+      "reward": "Winter Wildcards Guarantee Pack",
+      "countHint": 4,
+      "tasks": [
+        {
+          "description": "Score in 8",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Score in 8 separate matches in the Winter Wonderland League while having min. 1 Winter Wildcards in your starting XI."
+        },
+        {
+          "description": "Score in 6",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Score in 6 separate matches in the Winter Wonderland League while having min. 1 Winter Wildcards in your Starting XI."
+        },
+        {
+          "description": "Score in 3",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Score in 3 separate matches in the Winter Wonderland League while having min. 1 Winter Wildcards in your starting XI."
+        },
+        {
+          "description": "Score 1",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Score in 1 match in the Winter Wonderland League."
+        }
+      ],
+      "detailStatus": "complete",
+      "sp": 0,
+      "notes": "Imported from independent FCData. Confirm all restrictions in game."
+    },
+    {
       "sourceKey": "fcdata:287",
       "sourceUrl": "https://fcdata.io/objectives/287-into-the-blizzard/",
       "title": "Into the Blizzard",
@@ -443,83 +520,6 @@
           "target": 60,
           "mode": "Any",
           "rule": "Score 60 goals in any FUT game mode."
-        }
-      ],
-      "detailStatus": "complete",
-      "sp": 0,
-      "notes": "Imported from independent FCData. Confirm all restrictions in game."
-    },
-    {
-      "sourceKey": "fcdata:284",
-      "sourceUrl": "https://fcdata.io/objectives/284-winter-wonderland-league-objective/",
-      "title": "Winter Wonderland League Objective",
-      "category": "Campaign",
-      "expires": "2026-12-25T18:59",
-      "reward": "89 Pablo Aimar · 250 PL Barclaysmen Tokens",
-      "countHint": 9,
-      "tasks": [
-        {
-          "description": "Score in 14",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Score in 14 separate matches in the Winter Wonderland League."
-        },
-        {
-          "description": "Score in 12",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Score in 12 separate matches in the Winter Wonderland League."
-        },
-        {
-          "description": "Win 9",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Win 9 separate matches in the Winter Wonderland League."
-        },
-        {
-          "description": "Score in 8",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Score in 8 separate matches in the Winter Wonderland League."
-        },
-        {
-          "description": "Win 7",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Win 7 separate matches in the Winter Wonderland League."
-        },
-        {
-          "description": "Score in 6",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Score in 6 separate matches in the Winter Wonderland League."
-        },
-        {
-          "description": "Win 5",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Win 5 separate matches in the Winter Wonderland League."
-        },
-        {
-          "description": "Score in 3",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Score in 3 separate matches in the Winter Wonderland League."
-        },
-        {
-          "description": "Score 1",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Score in 1 match in the Winter Wonderland League."
         }
       ],
       "detailStatus": "complete",
