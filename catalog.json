@@ -2,12 +2,12 @@
   "version": 2,
   "source": "FCData public objective pages",
   "sourceUrl": "https://fcdata.io/objectives",
-  "updatedAt": "2026-12-23T11:31:55.499503+00:00",
+  "updatedAt": "2026-12-23T19:02:43.818873+00:00",
   "sourceMode": "SCHEDULED STATIC UPDATE",
   "live": false,
-  "totalFound": 48,
-  "reportedActive": 48,
-  "detailCount": 48,
+  "totalFound": 47,
+  "reportedActive": 47,
+  "detailCount": 47,
   "skipped": 0,
   "coverage": "complete",
   "warnings": [
@@ -58,76 +58,55 @@
       "notes": "Imported from independent FCData. Confirm all restrictions in game."
     },
     {
-      "sourceKey": "fcdata:284",
-      "sourceUrl": "https://fcdata.io/objectives/284-winter-wonderland-league-objective/",
-      "title": "Winter Wonderland League Objective",
+      "sourceKey": "fcdata:286",
+      "sourceUrl": "https://fcdata.io/objectives/286-winter-wildcards-daily-play-completionist/",
+      "title": "Winter Wildcards Daily Play Completionist",
       "category": "Campaign",
       "expires": "2026-12-25T18:59",
-      "reward": "89 Pablo Aimar · 250 PL Barclaysmen Tokens",
-      "countHint": 9,
+      "reward": "150 PL Barclaysmen Tokens",
+      "countHint": 6,
       "tasks": [
         {
-          "description": "Score in 14",
+          "description": "6 Completions",
           "metric": "custom",
           "target": 1,
           "mode": "Any",
-          "rule": "Score in 14 separate matches in the Winter Wonderland League."
+          "rule": "Complete the Winter Wildcards Daily Play Objective 6 times."
         },
         {
-          "description": "Score in 12",
+          "description": "5 Completions",
           "metric": "custom",
           "target": 1,
           "mode": "Any",
-          "rule": "Score in 12 separate matches in the Winter Wonderland League."
+          "rule": "Complete the Winter Wildcards Daily Play Objective 5 times."
         },
         {
-          "description": "Win 9",
+          "description": "4 Completions",
           "metric": "custom",
           "target": 1,
           "mode": "Any",
-          "rule": "Win 9 separate matches in the Winter Wonderland League."
+          "rule": "Complete the Winter Wildcards Daily Play Objective 4 times."
         },
         {
-          "description": "Score in 8",
+          "description": "3 Completions",
           "metric": "custom",
           "target": 1,
           "mode": "Any",
-          "rule": "Score in 8 separate matches in the Winter Wonderland League."
+          "rule": "Complete the Winter Wildcards Daily Play Objective 3 times."
         },
         {
-          "description": "Win 7",
+          "description": "2 Completions",
           "metric": "custom",
           "target": 1,
           "mode": "Any",
-          "rule": "Win 7 separate matches in the Winter Wonderland League."
+          "rule": "Complete the Winter Wildcards Daily Play Objective 2 times."
         },
         {
-          "description": "Score in 6",
+          "description": "1 Completion",
           "metric": "custom",
           "target": 1,
           "mode": "Any",
-          "rule": "Score in 6 separate matches in the Winter Wonderland League."
-        },
-        {
-          "description": "Win 5",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Win 5 separate matches in the Winter Wonderland League."
-        },
-        {
-          "description": "Score in 3",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Score in 3 separate matches in the Winter Wonderland League."
-        },
-        {
-          "description": "Score 1",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Score in 1 match in the Winter Wonderland League."
+          "rule": "Complete the Winter Wildcards Daily Play Objective 1 time."
         }
       ],
       "detailStatus": "complete",
@@ -254,6 +233,216 @@
       "notes": "Imported from independent FCData. Confirm all restrictions in game."
     },
     {
+      "sourceKey": "fcdata:290",
+      "sourceUrl": "https://fcdata.io/objectives/290-winter-wildcards-daily-play/",
+      "title": "Winter Wildcards Daily Play",
+      "category": "Campaign",
+      "expires": "2026-12-25T18:59",
+      "reward": "25 PL Barclaysmen Tokens · 50",
+      "countHint": 2,
+      "tasks": [
+        {
+          "description": "Score 2",
+          "metric": "goals",
+          "target": 2,
+          "mode": "Any",
+          "rule": "Score 2 goals in any FUT game mode."
+        },
+        {
+          "description": "Win 1",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Win 1 match in any FUT game mode."
+        }
+      ],
+      "detailStatus": "complete",
+      "sp": 0,
+      "notes": "Imported from independent FCData. Confirm all restrictions in game."
+    },
+    {
+      "sourceKey": "fcdata:287",
+      "sourceUrl": "https://fcdata.io/objectives/287-into-the-blizzard/",
+      "title": "Into the Blizzard",
+      "category": "Campaign",
+      "expires": "2027-01-01T18:59",
+      "reward": "200 PL Barclaysmen Tokens · Winter Wildcards Premium Badge",
+      "countHint": 7,
+      "tasks": [
+        {
+          "description": "Shatter the Ice",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Score at least 1 power shot goal in 15 separate matches in Squad Battles on min. Semi-Pro difficulty (or Rush/Rivals/Champions/Live Events)."
+        },
+        {
+          "description": "Snowed In",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Concede 3 goals or less in 10 separate matches in Squad Battles on min. Semi-Pro difficulty (or Rush/Rivals/Champions/Live Events)."
+        },
+        {
+          "description": "Crystal Finish",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Score at least 1 finesse goal in 20 separate matches in Squad Battles on min. Semi-Pro difficulty (or Rush/Rivals/Champions/Live Events)."
+        },
+        {
+          "description": "Through the Crevasse",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Assist 25 goals with a ground through ball in any FUT game mode."
+        },
+        {
+          "description": "Snowball Roll",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Score 25 low-driven goals in any FUT game mode."
+        },
+        {
+          "description": "Ice Cold Passing",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Assist at least 1 goal in 30 separate matches in any FUT game mode."
+        },
+        {
+          "description": "Avalanche of Goals",
+          "metric": "goals",
+          "target": 60,
+          "mode": "Any",
+          "rule": "Score 60 goals in any FUT game mode."
+        }
+      ],
+      "detailStatus": "complete",
+      "sp": 0,
+      "notes": "Imported from independent FCData. Confirm all restrictions in game."
+    },
+    {
+      "sourceKey": "fcdata:284",
+      "sourceUrl": "https://fcdata.io/objectives/284-winter-wonderland-league-objective/",
+      "title": "Winter Wonderland League Objective",
+      "category": "Campaign",
+      "expires": "2026-12-25T18:59",
+      "reward": "89 Pablo Aimar · 250 PL Barclaysmen Tokens",
+      "countHint": 9,
+      "tasks": [
+        {
+          "description": "Score in 14",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Score in 14 separate matches in the Winter Wonderland League."
+        },
+        {
+          "description": "Score in 12",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Score in 12 separate matches in the Winter Wonderland League."
+        },
+        {
+          "description": "Win 9",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Win 9 separate matches in the Winter Wonderland League."
+        },
+        {
+          "description": "Score in 8",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Score in 8 separate matches in the Winter Wonderland League."
+        },
+        {
+          "description": "Win 7",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Win 7 separate matches in the Winter Wonderland League."
+        },
+        {
+          "description": "Score in 6",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Score in 6 separate matches in the Winter Wonderland League."
+        },
+        {
+          "description": "Win 5",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Win 5 separate matches in the Winter Wonderland League."
+        },
+        {
+          "description": "Score in 3",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Score in 3 separate matches in the Winter Wonderland League."
+        },
+        {
+          "description": "Score 1",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Score in 1 match in the Winter Wonderland League."
+        }
+      ],
+      "detailStatus": "complete",
+      "sp": 0,
+      "notes": "Imported from independent FCData. Confirm all restrictions in game."
+    },
+    {
+      "sourceKey": "fcdata:285",
+      "sourceUrl": "https://fcdata.io/objectives/285-winter-wonderland-league-bonus-objective/",
+      "title": "Winter Wonderland League Bonus Objective",
+      "category": "Campaign",
+      "expires": "2026-12-25T18:59",
+      "reward": "Winter Wildcards Guarantee Pack",
+      "countHint": 4,
+      "tasks": [
+        {
+          "description": "Score in 8",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Score in 8 separate matches in the Winter Wonderland League while having min. 1 Winter Wildcards in your starting XI."
+        },
+        {
+          "description": "Score in 6",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Score in 6 separate matches in the Winter Wonderland League while having min. 1 Winter Wildcards in your Starting XI."
+        },
+        {
+          "description": "Score in 3",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Score in 3 separate matches in the Winter Wonderland League while having min. 1 Winter Wildcards in your starting XI."
+        },
+        {
+          "description": "Score 1",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Score in 1 match in the Winter Wonderland League."
+        }
+      ],
+      "detailStatus": "complete",
+      "sp": 0,
+      "notes": "Imported from independent FCData. Confirm all restrictions in game."
+    },
+    {
       "sourceKey": "fcdata:281",
       "sourceUrl": "https://fcdata.io/objectives/281-ultimate-gauntlet-6/",
       "title": "Ultimate Gauntlet 6",
@@ -331,195 +520,6 @@
           "target": 1,
           "mode": "Any",
           "rule": "Score 1 goal in the Ultimate Gauntlet 6."
-        }
-      ],
-      "detailStatus": "complete",
-      "sp": 0,
-      "notes": "Imported from independent FCData. Confirm all restrictions in game."
-    },
-    {
-      "sourceKey": "fcdata:286",
-      "sourceUrl": "https://fcdata.io/objectives/286-winter-wildcards-daily-play-completionist/",
-      "title": "Winter Wildcards Daily Play Completionist",
-      "category": "Campaign",
-      "expires": "2026-12-25T18:59",
-      "reward": "150 PL Barclaysmen Tokens",
-      "countHint": 6,
-      "tasks": [
-        {
-          "description": "6 Completions",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Complete the Winter Wildcards Daily Play Objective 6 times."
-        },
-        {
-          "description": "5 Completions",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Complete the Winter Wildcards Daily Play Objective 5 times."
-        },
-        {
-          "description": "4 Completions",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Complete the Winter Wildcards Daily Play Objective 4 times."
-        },
-        {
-          "description": "3 Completions",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Complete the Winter Wildcards Daily Play Objective 3 times."
-        },
-        {
-          "description": "2 Completions",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Complete the Winter Wildcards Daily Play Objective 2 times."
-        },
-        {
-          "description": "1 Completion",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Complete the Winter Wildcards Daily Play Objective 1 time."
-        }
-      ],
-      "detailStatus": "complete",
-      "sp": 0,
-      "notes": "Imported from independent FCData. Confirm all restrictions in game."
-    },
-    {
-      "sourceKey": "fcdata:290",
-      "sourceUrl": "https://fcdata.io/objectives/290-winter-wildcards-daily-play/",
-      "title": "Winter Wildcards Daily Play",
-      "category": "Campaign",
-      "expires": "2026-12-25T18:59",
-      "reward": "25 PL Barclaysmen Tokens · 50",
-      "countHint": 2,
-      "tasks": [
-        {
-          "description": "Score 2",
-          "metric": "goals",
-          "target": 2,
-          "mode": "Any",
-          "rule": "Score 2 goals in any FUT game mode."
-        },
-        {
-          "description": "Win 1",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Win 1 match in any FUT game mode."
-        }
-      ],
-      "detailStatus": "complete",
-      "sp": 0,
-      "notes": "Imported from independent FCData. Confirm all restrictions in game."
-    },
-    {
-      "sourceKey": "fcdata:285",
-      "sourceUrl": "https://fcdata.io/objectives/285-winter-wonderland-league-bonus-objective/",
-      "title": "Winter Wonderland League Bonus Objective",
-      "category": "Campaign",
-      "expires": "2026-12-25T18:59",
-      "reward": "Winter Wildcards Guarantee Pack",
-      "countHint": 4,
-      "tasks": [
-        {
-          "description": "Score in 8",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Score in 8 separate matches in the Winter Wonderland League while having min. 1 Winter Wildcards in your starting XI."
-        },
-        {
-          "description": "Score in 6",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Score in 6 separate matches in the Winter Wonderland League while having min. 1 Winter Wildcards in your Starting XI."
-        },
-        {
-          "description": "Score in 3",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Score in 3 separate matches in the Winter Wonderland League while having min. 1 Winter Wildcards in your starting XI."
-        },
-        {
-          "description": "Score 1",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Score in 1 match in the Winter Wonderland League."
-        }
-      ],
-      "detailStatus": "complete",
-      "sp": 0,
-      "notes": "Imported from independent FCData. Confirm all restrictions in game."
-    },
-    {
-      "sourceKey": "fcdata:287",
-      "sourceUrl": "https://fcdata.io/objectives/287-into-the-blizzard/",
-      "title": "Into the Blizzard",
-      "category": "Campaign",
-      "expires": "2027-01-01T18:59",
-      "reward": "200 PL Barclaysmen Tokens · Winter Wildcards Premium Badge",
-      "countHint": 7,
-      "tasks": [
-        {
-          "description": "Shatter the Ice",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Score at least 1 power shot goal in 15 separate matches in Squad Battles on min. Semi-Pro difficulty (or Rush/Rivals/Champions/Live Events)."
-        },
-        {
-          "description": "Snowed In",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Concede 3 goals or less in 10 separate matches in Squad Battles on min. Semi-Pro difficulty (or Rush/Rivals/Champions/Live Events)."
-        },
-        {
-          "description": "Crystal Finish",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Score at least 1 finesse goal in 20 separate matches in Squad Battles on min. Semi-Pro difficulty (or Rush/Rivals/Champions/Live Events)."
-        },
-        {
-          "description": "Through the Crevasse",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Assist 25 goals with a ground through ball in any FUT game mode."
-        },
-        {
-          "description": "Snowball Roll",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Score 25 low-driven goals in any FUT game mode."
-        },
-        {
-          "description": "Ice Cold Passing",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Assist at least 1 goal in 30 separate matches in any FUT game mode."
-        },
-        {
-          "description": "Avalanche of Goals",
-          "metric": "goals",
-          "target": 60,
-          "mode": "Any",
-          "rule": "Score 60 goals in any FUT game mode."
         }
       ],
       "detailStatus": "complete",
@@ -723,34 +723,6 @@
           "target": 1,
           "mode": "Any",
           "rule": "Watch the FC Pro Open Matchday 5 broadcast for at least 15 minutes. Broadcast will go live on December 14 at 18:00 UTC until 22:00 UTC."
-        }
-      ],
-      "detailStatus": "complete",
-      "sp": 0,
-      "notes": "Imported from independent FCData. Confirm all restrictions in game."
-    },
-    {
-      "sourceKey": "fcdata:251",
-      "sourceUrl": "https://fcdata.io/objectives/251-fc-pro-open-cup-2/",
-      "title": "FC Pro Open Cup 2",
-      "category": "FC Pro",
-      "expires": "2026-12-23T18:59",
-      "reward": "FC Pro Competitor Badge",
-      "countHint": 2,
-      "tasks": [
-        {
-          "description": "Compete",
-          "metric": "matches",
-          "target": 5,
-          "mode": "Any",
-          "rule": "Play 5 matches in the FC Pro Open Cup 2."
-        },
-        {
-          "description": "Reach Division 5 Rivals",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Reach Division 5 in Rivals to qualify for the FC Pro Open Cup 2."
         }
       ],
       "detailStatus": "complete",
