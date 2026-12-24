@@ -2,12 +2,12 @@
   "version": 2,
   "source": "FCData public objective pages",
   "sourceUrl": "https://fcdata.io/objectives",
-  "updatedAt": "2026-12-24T11:33:35.447837+00:00",
+  "updatedAt": "2026-12-24T18:49:05.012761+00:00",
   "sourceMode": "SCHEDULED STATIC UPDATE",
   "live": false,
-  "totalFound": 48,
-  "reportedActive": 48,
-  "detailCount": 48,
+  "totalFound": 54,
+  "reportedActive": 54,
+  "detailCount": 54,
   "skipped": 0,
   "coverage": "complete",
   "warnings": [
@@ -15,6 +15,370 @@
     "Scheduled snapshot; manual progress only."
   ],
   "groups": [
+    {
+      "sourceKey": "fcdata:242",
+      "sourceUrl": "https://fcdata.io/objectives/242-holiday-sweater-evolving-stage-2/",
+      "title": "Holiday Sweater Evolving - Stage 2",
+      "category": "Season",
+      "expires": "2027-01-14T08:59",
+      "reward": "Holiday Sweaters Kit 3 · 100",
+      "countHint": 3,
+      "tasks": [
+        {
+          "description": "Win 3",
+          "metric": "wins",
+          "target": 3,
+          "mode": "Any",
+          "rule": "Win 3 matches in any Football Ultimate Team game mode while having the Holiday Sweater Evolving - Stage 2 Kit equipped."
+        },
+        {
+          "description": "Score 3",
+          "metric": "goals",
+          "target": 3,
+          "mode": "Any",
+          "rule": "Score 3 goals in any Football Ultimate Team game mode while having the Holiday Sweater Evolving - Stage 2 Kit equipped."
+        },
+        {
+          "description": "Play 3",
+          "metric": "matches",
+          "target": 3,
+          "mode": "Any",
+          "rule": "Play 3 matches in any Football Ultimate Team game mode while having the Holiday Sweater Evolving - Stage 2 Kit equipped."
+        }
+      ],
+      "detailStatus": "complete",
+      "sp": 0,
+      "notes": "Imported from independent FCData. Confirm all restrictions in game."
+    },
+    {
+      "sourceKey": "fcdata:241",
+      "sourceUrl": "https://fcdata.io/objectives/241-holiday-sweater-evolving-stage-1/",
+      "title": "Holiday Sweater Evolving - Stage 1",
+      "category": "Season",
+      "expires": "2027-01-14T08:59",
+      "reward": "Holiday Sweaters Kit 2 · 100",
+      "countHint": 3,
+      "tasks": [
+        {
+          "description": "Win 3",
+          "metric": "wins",
+          "target": 3,
+          "mode": "Any",
+          "rule": "Win 3 matches in any Football Ultimate Team game mode while having the Holiday Sweater Evolving - Stage 1 Kit equipped."
+        },
+        {
+          "description": "Score 3",
+          "metric": "goals",
+          "target": 3,
+          "mode": "Any",
+          "rule": "Score 3 goals in any Football Ultimate Team game mode while having the Holiday Sweater Evolving - Stage 1 Kit equipped."
+        },
+        {
+          "description": "Play 3",
+          "metric": "matches",
+          "target": 3,
+          "mode": "Any",
+          "rule": "Play 3 matches in any Football Ultimate Team game mode while having the Holiday Sweater Evolving - Stage 1 Kit equipped."
+        }
+      ],
+      "detailStatus": "complete",
+      "sp": 0,
+      "notes": "Imported from independent FCData. Confirm all restrictions in game."
+    },
+    {
+      "sourceKey": "fcdata:223",
+      "sourceUrl": "https://fcdata.io/objectives/223-daily-objectives/",
+      "title": "Daily Objectives",
+      "category": "Daily",
+      "expires": "2026-12-31T18:59",
+      "reward": "10",
+      "countHint": 2,
+      "tasks": [
+        {
+          "description": "Play 1",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Play 1 match in any FUT game mode."
+        },
+        {
+          "description": "Scoring Success",
+          "metric": "goals",
+          "target": 2,
+          "mode": "Any",
+          "rule": "Score 2 goals in any FUT game mode."
+        }
+      ],
+      "detailStatus": "complete",
+      "sp": 0,
+      "notes": "Imported from independent FCData. Confirm all restrictions in game."
+    },
+    {
+      "sourceKey": "fcdata:226",
+      "sourceUrl": "https://fcdata.io/objectives/226-seasonal-objective/",
+      "title": "Seasonal Objective",
+      "category": "Season",
+      "expires": "2027-01-14T08:59",
+      "reward": "500",
+      "countHint": 5,
+      "tasks": [
+        {
+          "description": "Play 25",
+          "metric": "matches",
+          "target": 25,
+          "mode": "Any",
+          "rule": "Play 25 matches in Squad Battles on any difficulty (or Rivals/Champions)."
+        },
+        {
+          "description": "Play 20",
+          "metric": "matches",
+          "target": 20,
+          "mode": "Any",
+          "rule": "Play 20 matches in Squad Battles on any difficulty (or Rivals/Champions)."
+        },
+        {
+          "description": "Play 15",
+          "metric": "matches",
+          "target": 15,
+          "mode": "Any",
+          "rule": "Play 15 matches in Squad Battles on any difficulty (or Rivals/Champions)."
+        },
+        {
+          "description": "Play 10",
+          "metric": "matches",
+          "target": 10,
+          "mode": "Any",
+          "rule": "Play 10 matches in Squad Battles on any difficulty (or Rivals/Champions)."
+        },
+        {
+          "description": "Play 5",
+          "metric": "matches",
+          "target": 5,
+          "mode": "Any",
+          "rule": "Play 5 matches in Squad Battles on any difficulty (or Rivals/Champions)."
+        }
+      ],
+      "detailStatus": "complete",
+      "sp": 0,
+      "notes": "Imported from independent FCData. Confirm all restrictions in game."
+    },
+    {
+      "sourceKey": "fcdata:243",
+      "sourceUrl": "https://fcdata.io/objectives/243-holiday-sweater-evolving-stage-3/",
+      "title": "Holiday Sweater Evolving - Stage 3",
+      "category": "Season",
+      "expires": "2027-01-14T08:59",
+      "reward": "3x 84+ Gold Players Pack · 350",
+      "countHint": 3,
+      "tasks": [
+        {
+          "description": "Win 3",
+          "metric": "wins",
+          "target": 3,
+          "mode": "Any",
+          "rule": "Win 3 matches in any Football Ultimate Team game mode while having the Holiday Sweater Evolving - Stage 3 Kit equipped."
+        },
+        {
+          "description": "Score 3",
+          "metric": "goals",
+          "target": 3,
+          "mode": "Any",
+          "rule": "Score 3 goals in any Football Ultimate Team game mode while having the Holiday Sweater Evolving - Stage 3 Kit equipped."
+        },
+        {
+          "description": "Play 3",
+          "metric": "matches",
+          "target": 3,
+          "mode": "Any",
+          "rule": "Play 3 matches in any Football Ultimate Team game mode while having the Holiday Sweater Evolving - Stage 3 Kit equipped."
+        }
+      ],
+      "detailStatus": "complete",
+      "sp": 0,
+      "notes": "Imported from independent FCData. Confirm all restrictions in game."
+    },
+    {
+      "sourceKey": "fcdata:322",
+      "sourceUrl": "https://fcdata.io/objectives/322-winter-wildcards-live-event-completionist/",
+      "title": "Winter Wildcards Live Event Completionist",
+      "category": "Campaign",
+      "expires": "2027-01-01T18:59",
+      "reward": "86 Rodrigo De Paul · Positional Excellence",
+      "countHint": 4,
+      "tasks": [
+        {
+          "description": "Complete Snowball Brawl",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Complete the Winter Wildcards Snowball Brawl Objective."
+        },
+        {
+          "description": "Complete Snowy Showoff",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Complete the Winter Wildcards Snowy Showoff Objective."
+        },
+        {
+          "description": "Complete Silver Stars",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Complete the Winter Wildcards Silver Stars Objective."
+        },
+        {
+          "description": "Complete Frozen Frenzy",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Complete the Winter Wildcards Frozen Frenzy Objective."
+        }
+      ],
+      "detailStatus": "complete",
+      "sp": 0,
+      "notes": "Imported from independent FCData. Confirm all restrictions in game."
+    },
+    {
+      "sourceKey": "fcdata:230",
+      "sourceUrl": "https://fcdata.io/objectives/230-weekly-objectives/",
+      "title": "Weekly Objectives",
+      "category": "Weekly",
+      "expires": "2026-12-31T18:59",
+      "reward": "1,000",
+      "countHint": 5,
+      "tasks": [
+        {
+          "description": "Score 10",
+          "metric": "goals",
+          "target": 10,
+          "mode": "Any",
+          "rule": "Score 10 goals in any FUT game mode using a player from Arsenal (Premier League)."
+        },
+        {
+          "description": "Win 10",
+          "metric": "wins",
+          "target": 10,
+          "mode": "Any",
+          "rule": "Win 10 matches in Squad Battles on min. Semi-Pro difficulty (or Rivals/Champions/Live Events/Rush)."
+        },
+        {
+          "description": "Play 10",
+          "metric": "matches",
+          "target": 10,
+          "mode": "Any",
+          "rule": "Play 10 matches in Squad Battles on any difficulty (or Rush/Rivals)."
+        },
+        {
+          "description": "Buy 10",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Buy 10 Player Items using Buy Now in the Transfer Market."
+        },
+        {
+          "description": "List 10",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "List 10 player items in the Transfer Market."
+        }
+      ],
+      "detailStatus": "complete",
+      "sp": 0,
+      "notes": "Imported from independent FCData. Confirm all restrictions in game."
+    },
+    {
+      "sourceKey": "fcdata:215",
+      "sourceUrl": "https://fcdata.io/objectives/215-weekly-rush-points/",
+      "title": "Weekly Rush Points",
+      "category": "Weekly",
+      "expires": "2026-12-31T18:59",
+      "reward": "100 PL Barclaysmen Tokens",
+      "countHint": 5,
+      "tasks": [
+        {
+          "description": "35,000 Rush Points",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Rush",
+          "rule": "Earn 35,000 points by completing bonuses in Rush."
+        },
+        {
+          "description": "25,000 Rush Points",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Rush",
+          "rule": "Earn 25,000 points by completing bonuses in Rush."
+        },
+        {
+          "description": "20,000 Rush Points",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Rush",
+          "rule": "Earn 20,000 points by completing bonuses in Rush."
+        },
+        {
+          "description": "10,000 Rush Points",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Rush",
+          "rule": "Earn 10,000 points by completing bonuses in Rush."
+        },
+        {
+          "description": "2,500 Rush Points",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Rush",
+          "rule": "Earn 2,500 points by completing bonuses in Rush."
+        }
+      ],
+      "detailStatus": "complete",
+      "sp": 0,
+      "notes": "Imported from independent FCData. Confirm all restrictions in game."
+    },
+    {
+      "sourceKey": "fcdata:289",
+      "sourceUrl": "https://fcdata.io/objectives/289-frozen-frenzy/",
+      "title": "Frozen Frenzy",
+      "category": "Campaign",
+      "expires": "2026-12-26T18:59",
+      "reward": "2x 85+ Gold Players Pack",
+      "countHint": 4,
+      "tasks": [
+        {
+          "description": "Score in 6",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Score at least 1 goal in 6 separate matches in the Winter Wildcards Frozen Frenzy Live Event."
+        },
+        {
+          "description": "Win 4",
+          "metric": "wins",
+          "target": 4,
+          "mode": "Any",
+          "rule": "Win 4 matches in the Winter Wildcards Frozen Frenzy Live Event."
+        },
+        {
+          "description": "Win 2",
+          "metric": "wins",
+          "target": 2,
+          "mode": "Any",
+          "rule": "Win 2 matches in the Winter Wildcards Frozen Frenzy Live Event."
+        },
+        {
+          "description": "Score 1",
+          "metric": "goals",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Score 1 goal in the Winter Wildcards Frozen Frenzy Live Event."
+        }
+      ],
+      "detailStatus": "complete",
+      "sp": 0,
+      "notes": "Imported from independent FCData. Confirm all restrictions in game."
+    },
     {
       "sourceKey": "fcdata:298",
       "sourceUrl": "https://fcdata.io/objectives/298-by-a-whisker/",
@@ -93,90 +457,6 @@
       "notes": "Imported from independent FCData. Confirm all restrictions in game."
     },
     {
-      "sourceKey": "fcdata:281",
-      "sourceUrl": "https://fcdata.io/objectives/281-ultimate-gauntlet-6/",
-      "title": "Ultimate Gauntlet 6",
-      "category": "Campaign",
-      "expires": "2026-12-25T18:59",
-      "reward": "87 Éverton Ribeiro · 250 PL Barclaysmen Tokens · 4x 85+ Gold Players Pack",
-      "countHint": 10,
-      "tasks": [
-        {
-          "description": "Score in 14",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Score at least 1 goal in 14 separate matches in the Ultimate Gauntlet 6."
-        },
-        {
-          "description": "Score in 10",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Score at least 1 goal in 10 separate matches in the Ultimate Gauntlet 6."
-        },
-        {
-          "description": "Double Perfect",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Win all 3 matches in a single Ultimate Gauntlet 6 round, twice."
-        },
-        {
-          "description": "Perfect Round",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Win all 3 matches in a single Ultimate Gauntlet 6 round."
-        },
-        {
-          "description": "A Pair of Doubles",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Win at least 2 matches in a single Ultimate Gauntlet 6 round, twice."
-        },
-        {
-          "description": "Doubles",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Win at least 2 matches in a single Ultimate Gauntlet 6 round."
-        },
-        {
-          "description": "Win 3",
-          "metric": "wins",
-          "target": 3,
-          "mode": "Any",
-          "rule": "Win 3 matches in the Ultimate Gauntlet 6."
-        },
-        {
-          "description": "Win 1",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Win 1 match in the Ultimate Gauntlet 6."
-        },
-        {
-          "description": "Score in 4",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Score at least 1 goal in 4 separate matches in the Ultimate Gauntlet 6."
-        },
-        {
-          "description": "Score 1",
-          "metric": "goals",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Score 1 goal in the Ultimate Gauntlet 6."
-        }
-      ],
-      "detailStatus": "complete",
-      "sp": 0,
-      "notes": "Imported from independent FCData. Confirm all restrictions in game."
-    },
-    {
       "sourceKey": "fcdata:286",
       "sourceUrl": "https://fcdata.io/objectives/286-winter-wildcards-daily-play-completionist/",
       "title": "Winter Wildcards Daily Play Completionist",
@@ -226,153 +506,6 @@
           "target": 1,
           "mode": "Any",
           "rule": "Complete the Winter Wildcards Daily Play Objective 1 time."
-        }
-      ],
-      "detailStatus": "complete",
-      "sp": 0,
-      "notes": "Imported from independent FCData. Confirm all restrictions in game."
-    },
-    {
-      "sourceKey": "fcdata:294",
-      "sourceUrl": "https://fcdata.io/objectives/294-winter-wildcards-crafting-upgrade-completionist/",
-      "title": "Winter Wildcards Crafting Upgrade Completionist",
-      "category": "Campaign",
-      "expires": "2027-01-29T18:59",
-      "reward": "2x 85+ Gold Players Pack",
-      "countHint": 15,
-      "tasks": [
-        {
-          "description": "100 Completions",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Complete the Winter Wildcards Crafting Upgrade SBC 100 times."
-        },
-        {
-          "description": "95 Completions",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Complete the Winter Wildcards Crafting Upgrade SBC 95 times."
-        },
-        {
-          "description": "90 Completions",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Complete the Winter Wildcards Crafting Upgrade SBC 90 times."
-        },
-        {
-          "description": "80 Completions",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Complete the Winter Wildcards Crafting Upgrade SBC 80 times."
-        },
-        {
-          "description": "70 Completions",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Complete the Winter Wildcards Crafting Upgrade SBC 70 times."
-        },
-        {
-          "description": "60 Completions",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Complete the Winter Wildcards Crafting Upgrade SBC 60 times."
-        },
-        {
-          "description": "50 Completions",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Complete the Winter Wildcards Crafting Upgrade SBC 50 times."
-        },
-        {
-          "description": "45 Completions",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Complete the Winter Wildcards Crafting Upgrade SBC 45 times."
-        },
-        {
-          "description": "40 Completions",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Complete the Winter Wildcards Crafting Upgrade SBC 40 times."
-        },
-        {
-          "description": "35 Completions",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Complete the Winter Wildcards Crafting Upgrade SBC 35 times."
-        },
-        {
-          "description": "30 Completions",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Complete the Winter Wildcards Crafting Upgrade SBC 30 times."
-        },
-        {
-          "description": "25 Completions",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Complete the Winter Wildcards Crafting Upgrade SBC 25 times."
-        },
-        {
-          "description": "20 Completions",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Complete the Winter Wildcards Crafting Upgrade SBC 20 times."
-        },
-        {
-          "description": "15 Completions",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Complete the Winter Wildcards Crafting Upgrade SBC 15 times."
-        },
-        {
-          "description": "10 Completions",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Complete the Winter Wildcards Crafting Upgrade SBC 10 times."
-        }
-      ],
-      "detailStatus": "complete",
-      "sp": 0,
-      "notes": "Imported from independent FCData. Confirm all restrictions in game."
-    },
-    {
-      "sourceKey": "fcdata:290",
-      "sourceUrl": "https://fcdata.io/objectives/290-winter-wildcards-daily-play/",
-      "title": "Winter Wildcards Daily Play",
-      "category": "Campaign",
-      "expires": "2026-12-25T18:59",
-      "reward": "25 PL Barclaysmen Tokens · 50",
-      "countHint": 2,
-      "tasks": [
-        {
-          "description": "Score 2",
-          "metric": "goals",
-          "target": 2,
-          "mode": "Any",
-          "rule": "Score 2 goals in any FUT game mode."
-        },
-        {
-          "description": "Win 1",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Win 1 match in any FUT game mode."
         }
       ],
       "detailStatus": "complete",
@@ -562,48 +695,83 @@
       "notes": "Imported from independent FCData. Confirm all restrictions in game."
     },
     {
-      "sourceKey": "fcdata:229",
-      "sourceUrl": "https://fcdata.io/objectives/229-weekly-objectives/",
-      "title": "Weekly Objectives",
-      "category": "Weekly",
-      "expires": "2026-12-24T18:59",
-      "reward": "750",
-      "countHint": 5,
+      "sourceKey": "fcdata:281",
+      "sourceUrl": "https://fcdata.io/objectives/281-ultimate-gauntlet-6/",
+      "title": "Ultimate Gauntlet 6",
+      "category": "Campaign",
+      "expires": "2026-12-25T18:59",
+      "reward": "87 Éverton Ribeiro · 250 PL Barclaysmen Tokens · 4x 85+ Gold Players Pack",
+      "countHint": 10,
       "tasks": [
         {
-          "description": "Score 10",
-          "metric": "goals",
-          "target": 10,
+          "description": "Score in 14",
+          "metric": "custom",
+          "target": 1,
           "mode": "Any",
-          "rule": "Score 10 goals in any FUT game mode using a player from Chelsea (Premier League)."
+          "rule": "Score at least 1 goal in 14 separate matches in the Ultimate Gauntlet 6."
         },
         {
-          "description": "Win 10",
+          "description": "Score in 10",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Score at least 1 goal in 10 separate matches in the Ultimate Gauntlet 6."
+        },
+        {
+          "description": "Double Perfect",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Win all 3 matches in a single Ultimate Gauntlet 6 round, twice."
+        },
+        {
+          "description": "Perfect Round",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Win all 3 matches in a single Ultimate Gauntlet 6 round."
+        },
+        {
+          "description": "A Pair of Doubles",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Win at least 2 matches in a single Ultimate Gauntlet 6 round, twice."
+        },
+        {
+          "description": "Doubles",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Win at least 2 matches in a single Ultimate Gauntlet 6 round."
+        },
+        {
+          "description": "Win 3",
           "metric": "wins",
-          "target": 10,
+          "target": 3,
           "mode": "Any",
-          "rule": "Win 10 matches in Squad Battles on min. Semi-Pro difficulty (or Rivals/Champions/Live Events/Rush)."
+          "rule": "Win 3 matches in the Ultimate Gauntlet 6."
         },
         {
-          "description": "Play 10",
-          "metric": "matches",
-          "target": 10,
-          "mode": "Any",
-          "rule": "Play 10 matches in Squad Battles on any difficulty (or Rush/Rivals)."
-        },
-        {
-          "description": "Buy 10",
+          "description": "Win 1",
           "metric": "custom",
           "target": 1,
           "mode": "Any",
-          "rule": "Buy 10 Player Items using Buy Now in the Transfer Market."
+          "rule": "Win 1 match in the Ultimate Gauntlet 6."
         },
         {
-          "description": "List 10",
+          "description": "Score in 4",
           "metric": "custom",
           "target": 1,
           "mode": "Any",
-          "rule": "List 10 player items in the Transfer Market."
+          "rule": "Score at least 1 goal in 4 separate matches in the Ultimate Gauntlet 6."
+        },
+        {
+          "description": "Score 1",
+          "metric": "goals",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Score 1 goal in the Ultimate Gauntlet 6."
         }
       ],
       "detailStatus": "complete",
@@ -611,27 +779,27 @@
       "notes": "Imported from independent FCData. Confirm all restrictions in game."
     },
     {
-      "sourceKey": "fcdata:222",
-      "sourceUrl": "https://fcdata.io/objectives/222-daily-objectives/",
-      "title": "Daily Objectives",
-      "category": "Daily",
-      "expires": "2026-12-24T18:59",
-      "reward": "10",
+      "sourceKey": "fcdata:290",
+      "sourceUrl": "https://fcdata.io/objectives/290-winter-wildcards-daily-play/",
+      "title": "Winter Wildcards Daily Play",
+      "category": "Campaign",
+      "expires": "2026-12-25T18:59",
+      "reward": "25 PL Barclaysmen Tokens · 50",
       "countHint": 2,
       "tasks": [
         {
-          "description": "Play 1",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Play 1 match in any FUT game mode."
-        },
-        {
-          "description": "Scoring Success",
+          "description": "Score 2",
           "metric": "goals",
           "target": 2,
           "mode": "Any",
           "rule": "Score 2 goals in any FUT game mode."
+        },
+        {
+          "description": "Win 1",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Win 1 match in any FUT game mode."
         }
       ],
       "detailStatus": "complete",
@@ -639,48 +807,118 @@
       "notes": "Imported from independent FCData. Confirm all restrictions in game."
     },
     {
-      "sourceKey": "fcdata:214",
-      "sourceUrl": "https://fcdata.io/objectives/214-weekly-rush-points/",
-      "title": "Weekly Rush Points",
-      "category": "Weekly",
-      "expires": "2026-12-24T18:59",
-      "reward": "100 PL Barclaysmen Tokens",
-      "countHint": 5,
+      "sourceKey": "fcdata:294",
+      "sourceUrl": "https://fcdata.io/objectives/294-winter-wildcards-crafting-upgrade-completionist/",
+      "title": "Winter Wildcards Crafting Upgrade Completionist",
+      "category": "Campaign",
+      "expires": "2027-01-29T18:59",
+      "reward": "2x 85+ Gold Players Pack",
+      "countHint": 15,
       "tasks": [
         {
-          "description": "35,000 Rush Points",
+          "description": "100 Completions",
           "metric": "custom",
           "target": 1,
-          "mode": "Rush",
-          "rule": "Earn 35,000 points by completing bonuses in Rush."
+          "mode": "Any",
+          "rule": "Complete the Winter Wildcards Crafting Upgrade SBC 100 times."
         },
         {
-          "description": "25,000 Rush Points",
+          "description": "95 Completions",
           "metric": "custom",
           "target": 1,
-          "mode": "Rush",
-          "rule": "Earn 25,000 points by completing bonuses in Rush."
+          "mode": "Any",
+          "rule": "Complete the Winter Wildcards Crafting Upgrade SBC 95 times."
         },
         {
-          "description": "20,000 Rush Points",
+          "description": "90 Completions",
           "metric": "custom",
           "target": 1,
-          "mode": "Rush",
-          "rule": "Earn 20,000 points by completing bonuses in Rush."
+          "mode": "Any",
+          "rule": "Complete the Winter Wildcards Crafting Upgrade SBC 90 times."
         },
         {
-          "description": "10,000 Rush Points",
+          "description": "80 Completions",
           "metric": "custom",
           "target": 1,
-          "mode": "Rush",
-          "rule": "Earn 10,000 points by completing bonuses in Rush."
+          "mode": "Any",
+          "rule": "Complete the Winter Wildcards Crafting Upgrade SBC 80 times."
         },
         {
-          "description": "2,500 Rush Points",
+          "description": "70 Completions",
           "metric": "custom",
           "target": 1,
-          "mode": "Rush",
-          "rule": "Earn 2,500 points by completing bonuses in Rush."
+          "mode": "Any",
+          "rule": "Complete the Winter Wildcards Crafting Upgrade SBC 70 times."
+        },
+        {
+          "description": "60 Completions",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Complete the Winter Wildcards Crafting Upgrade SBC 60 times."
+        },
+        {
+          "description": "50 Completions",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Complete the Winter Wildcards Crafting Upgrade SBC 50 times."
+        },
+        {
+          "description": "45 Completions",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Complete the Winter Wildcards Crafting Upgrade SBC 45 times."
+        },
+        {
+          "description": "40 Completions",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Complete the Winter Wildcards Crafting Upgrade SBC 40 times."
+        },
+        {
+          "description": "35 Completions",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Complete the Winter Wildcards Crafting Upgrade SBC 35 times."
+        },
+        {
+          "description": "30 Completions",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Complete the Winter Wildcards Crafting Upgrade SBC 30 times."
+        },
+        {
+          "description": "25 Completions",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Complete the Winter Wildcards Crafting Upgrade SBC 25 times."
+        },
+        {
+          "description": "20 Completions",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Complete the Winter Wildcards Crafting Upgrade SBC 20 times."
+        },
+        {
+          "description": "15 Completions",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Complete the Winter Wildcards Crafting Upgrade SBC 15 times."
+        },
+        {
+          "description": "10 Completions",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Complete the Winter Wildcards Crafting Upgrade SBC 10 times."
         }
       ],
       "detailStatus": "complete",
@@ -863,6 +1101,55 @@
       "notes": "Imported from independent FCData. Confirm all restrictions in game."
     },
     {
+      "sourceKey": "fcdata:270",
+      "sourceUrl": "https://fcdata.io/objectives/270-season-3-pl-barclaysmen-tiered-objective/",
+      "title": "Season 3 PL Barclaysmen Tiered Objective",
+      "category": "Campaign",
+      "expires": "2027-01-14T08:59",
+      "reward": "No reward listed",
+      "countHint": 5,
+      "tasks": [
+        {
+          "description": "Tier 5",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Reach 150,000 Points in the Premier League Barclaysmen Live Event."
+        },
+        {
+          "description": "Tier 4",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Reach 130,000 Points in the Premier League Barclaysmen Live Event."
+        },
+        {
+          "description": "Tier 3",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Reach 110,000 Points in the Premier League Barclaysmen Live Event."
+        },
+        {
+          "description": "Tier 2",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Reach 40,000 Points in the Premier League Barclaysmen Live Event."
+        },
+        {
+          "description": "Tier 1",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Reach 17,500 Points in the Premier League Barclaysmen Live Event."
+        }
+      ],
+      "detailStatus": "complete",
+      "sp": 0,
+      "notes": "Imported from independent FCData. Confirm all restrictions in game."
+    },
+    {
       "sourceKey": "fcdata:246",
       "sourceUrl": "https://fcdata.io/objectives/246-welcome-to-premier-league-barclaysmen/",
       "title": "Welcome to Premier League Barclaysmen",
@@ -926,55 +1213,6 @@
           "target": 5,
           "mode": "Any",
           "rule": "Score 5 goals in the PL Barclaysmen Live Event with a player from France."
-        }
-      ],
-      "detailStatus": "complete",
-      "sp": 0,
-      "notes": "Imported from independent FCData. Confirm all restrictions in game."
-    },
-    {
-      "sourceKey": "fcdata:270",
-      "sourceUrl": "https://fcdata.io/objectives/270-season-3-pl-barclaysmen-tiered-objective/",
-      "title": "Season 3 PL Barclaysmen Tiered Objective",
-      "category": "Campaign",
-      "expires": "2027-01-14T08:59",
-      "reward": "No reward listed",
-      "countHint": 5,
-      "tasks": [
-        {
-          "description": "Tier 5",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Reach 150,000 Points in the Premier League Barclaysmen Live Event."
-        },
-        {
-          "description": "Tier 4",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Reach 130,000 Points in the Premier League Barclaysmen Live Event."
-        },
-        {
-          "description": "Tier 3",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Reach 110,000 Points in the Premier League Barclaysmen Live Event."
-        },
-        {
-          "description": "Tier 2",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Reach 40,000 Points in the Premier League Barclaysmen Live Event."
-        },
-        {
-          "description": "Tier 1",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Reach 17,500 Points in the Premier League Barclaysmen Live Event."
         }
       ],
       "detailStatus": "complete",
@@ -1241,34 +1479,48 @@
       "notes": "Imported from independent FCData. Confirm all restrictions in game."
     },
     {
-      "sourceKey": "fcdata:26",
-      "sourceUrl": "https://fcdata.io/objectives/26-first-team-dreams/",
-      "title": "First Team Dreams",
+      "sourceKey": "fcdata:27",
+      "sourceUrl": "https://fcdata.io/objectives/27-rising-through-the-ranks/",
+      "title": "Rising Through the Ranks",
       "category": "Foundations",
       "expires": "2031-10-01T18:59",
-      "reward": "Engine · 81 Keane Lewis-Potter",
-      "countHint": 3,
+      "reward": "2x 80-83 Premier League Gold Players Pack · Transfer Market Access",
+      "countHint": 5,
       "tasks": [
         {
-          "description": "Targeted Investments",
+          "description": "Consumable Craze",
           "metric": "custom",
           "target": 1,
           "mode": "Any",
-          "rule": "Complete 3 Squad Building Challenge groups."
+          "rule": "Apply a Consumable item."
         },
         {
-          "description": "Trading Up",
+          "description": "Style and Substance",
           "metric": "custom",
           "target": 1,
           "mode": "Any",
-          "rule": "Complete the Bronze Upgrade Squad Building Challenge group."
+          "rule": "Apply a Chemistry Style item."
         },
         {
-          "description": "Players Come, Players Go",
+          "description": "Form Fitting",
           "metric": "custom",
           "target": 1,
           "mode": "Any",
-          "rule": "Complete the \"Intro to Streamlined SBCs\" Squad Building Challenge group."
+          "rule": "Change your Club's Formation."
+        },
+        {
+          "description": "For Club and Crest",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Change your Club name."
+        },
+        {
+          "description": "Play 1",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Play a match in any FUT game mode."
         }
       ],
       "detailStatus": "complete",
@@ -1276,41 +1528,90 @@
       "notes": "Imported from independent FCData. Confirm all restrictions in game."
     },
     {
-      "sourceKey": "fcdata:47",
-      "sourceUrl": "https://fcdata.io/objectives/47-transfer-market-milestone/",
-      "title": "Transfer Market Milestone",
+      "sourceKey": "fcdata:48",
+      "sourceUrl": "https://fcdata.io/objectives/48-live-events-milestone/",
+      "title": "Live Events Milestone",
       "category": "Milestones",
       "expires": "2031-10-01T18:59",
-      "reward": "Coin Boost",
-      "countHint": 4,
+      "reward": "1 Of 2 80+ Gold Player Pick",
+      "countHint": 3,
       "tasks": [
         {
-          "description": "List 50",
+          "description": "Play 20",
           "metric": "custom",
           "target": 1,
-          "mode": "Any",
-          "rule": "List 50 players on the Transfer Market."
+          "mode": "Live Events",
+          "rule": "Play 20 Live Events matches."
         },
         {
-          "description": "List 25",
+          "description": "Play 10",
           "metric": "custom",
           "target": 1,
-          "mode": "Any",
-          "rule": "List 25 players on the Transfer Market."
+          "mode": "Live Events",
+          "rule": "Play 10 Live Events matches."
         },
         {
-          "description": "50 Buy Now",
+          "description": "Play 5",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Live Events",
+          "rule": "Play 5 Live Events matches."
+        }
+      ],
+      "detailStatus": "complete",
+      "sp": 0,
+      "notes": "Imported from independent FCData. Confirm all restrictions in game."
+    },
+    {
+      "sourceKey": "fcdata:58",
+      "sourceUrl": "https://fcdata.io/objectives/58-goals-and-assist-mastery/",
+      "title": "Goals and Assist Mastery",
+      "category": "Mastery",
+      "expires": "2031-10-01T18:59",
+      "reward": "Stadium Trophy · Giant Gold Pack",
+      "countHint": 6,
+      "tasks": [
+        {
+          "description": "50 Assists from Crosses",
           "metric": "custom",
           "target": 1,
           "mode": "Any",
-          "rule": "Buy 50 players using Buy Now on the Transfer Market."
+          "rule": "Assist 50 times from a cross in any FUT game mode."
         },
         {
-          "description": "25 Buy Now",
+          "description": "50 Direct Free Kicks",
           "metric": "custom",
           "target": 1,
           "mode": "Any",
-          "rule": "Buy 25 players using Buy Now on the Transfer Market."
+          "rule": "Score 50 direct Free Kicks in any FUT game mode."
+        },
+        {
+          "description": "Score 500",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Score 500 times in Squad Battles on min. Semi-Pro difficulty (or Rivals/Champions/Live Events)."
+        },
+        {
+          "description": "Score 100",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Score 100 times in Squad Battles on min. Semi-Pro difficulty (or Rivals/Champions/Live Events)."
+        },
+        {
+          "description": "Assist 500",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Assist 500 times in Squad Battles on min. Semi-Pro difficulty (or Rivals/Champions/Live Events)."
+        },
+        {
+          "description": "Assist 100",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Assist 100 times in Squad Battles on min. Semi-Pro difficulty (or Rivals/Champions/Live Events)."
         }
       ],
       "detailStatus": "complete",
@@ -1409,230 +1710,6 @@
       "notes": "Imported from independent FCData. Confirm all restrictions in game."
     },
     {
-      "sourceKey": "fcdata:48",
-      "sourceUrl": "https://fcdata.io/objectives/48-live-events-milestone/",
-      "title": "Live Events Milestone",
-      "category": "Milestones",
-      "expires": "2031-10-01T18:59",
-      "reward": "1 Of 2 80+ Gold Player Pick",
-      "countHint": 3,
-      "tasks": [
-        {
-          "description": "Play 20",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Live Events",
-          "rule": "Play 20 Live Events matches."
-        },
-        {
-          "description": "Play 10",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Live Events",
-          "rule": "Play 10 Live Events matches."
-        },
-        {
-          "description": "Play 5",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Live Events",
-          "rule": "Play 5 Live Events matches."
-        }
-      ],
-      "detailStatus": "complete",
-      "sp": 0,
-      "notes": "Imported from independent FCData. Confirm all restrictions in game."
-    },
-    {
-      "sourceKey": "fcdata:59",
-      "sourceUrl": "https://fcdata.io/objectives/59-first-owned-mastery/",
-      "title": "First Owned Mastery",
-      "category": "Mastery",
-      "expires": "2031-10-01T18:59",
-      "reward": "Giant Gold Pack · 10,000 Coins",
-      "countHint": 3,
-      "tasks": [
-        {
-          "description": "First Owned Win 100",
-          "metric": "wins",
-          "target": 100,
-          "mode": "Any",
-          "rule": "Win 100 matches in any FUT game mode with a starting squad of First Owned players."
-        },
-        {
-          "description": "First Owned Win 50",
-          "metric": "wins",
-          "target": 50,
-          "mode": "Any",
-          "rule": "Win 50 matches in any FUT game mode with a starting squad of First Owned players."
-        },
-        {
-          "description": "First Owned Win 25",
-          "metric": "wins",
-          "target": 25,
-          "mode": "Any",
-          "rule": "Win 25 matches in any FUT game mode with a starting squad of First Owned players."
-        }
-      ],
-      "detailStatus": "complete",
-      "sp": 0,
-      "notes": "Imported from independent FCData. Confirm all restrictions in game."
-    },
-    {
-      "sourceKey": "fcdata:54",
-      "sourceUrl": "https://fcdata.io/objectives/54-squad-battles-mastery/",
-      "title": "Squad Battles Mastery",
-      "category": "Mastery",
-      "expires": "2031-10-01T18:59",
-      "reward": "Giant Gold Pack",
-      "countHint": 3,
-      "tasks": [
-        {
-          "description": "Win 100",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Squad Battles",
-          "rule": "Win 100 Squad Battles matches on min. Semi-Pro difficulty."
-        },
-        {
-          "description": "Win 50",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Squad Battles",
-          "rule": "Win 50 Squad Battles matches on min. Semi-Pro difficulty."
-        },
-        {
-          "description": "Win 25",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Squad Battles",
-          "rule": "Win 25 Squad Battles matches on min. Semi-Pro difficulty."
-        }
-      ],
-      "detailStatus": "complete",
-      "sp": 0,
-      "notes": "Imported from independent FCData. Confirm all restrictions in game."
-    },
-    {
-      "sourceKey": "fcdata:27",
-      "sourceUrl": "https://fcdata.io/objectives/27-rising-through-the-ranks/",
-      "title": "Rising Through the Ranks",
-      "category": "Foundations",
-      "expires": "2031-10-01T18:59",
-      "reward": "2x 80-83 Premier League Gold Players Pack · Transfer Market Access",
-      "countHint": 5,
-      "tasks": [
-        {
-          "description": "Consumable Craze",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Apply a Consumable item."
-        },
-        {
-          "description": "Style and Substance",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Apply a Chemistry Style item."
-        },
-        {
-          "description": "Form Fitting",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Change your Club's Formation."
-        },
-        {
-          "description": "For Club and Crest",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Change your Club name."
-        },
-        {
-          "description": "Play 1",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Play a match in any FUT game mode."
-        }
-      ],
-      "detailStatus": "complete",
-      "sp": 0,
-      "notes": "Imported from independent FCData. Confirm all restrictions in game."
-    },
-    {
-      "sourceKey": "fcdata:49",
-      "sourceUrl": "https://fcdata.io/objectives/49-squad-building-milestone/",
-      "title": "Squad Building Milestone",
-      "category": "Milestones",
-      "expires": "2031-10-01T18:59",
-      "reward": "Large Gold Pack",
-      "countHint": 3,
-      "tasks": [
-        {
-          "description": "25 SBCs",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Complete 25 Squad Building Challenge groups."
-        },
-        {
-          "description": "10 SBCs",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Complete 10 Squad Building Challenge groups."
-        },
-        {
-          "description": "5 SBCs",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Complete 5 Squad Building Challenge groups."
-        }
-      ],
-      "detailStatus": "complete",
-      "sp": 0,
-      "notes": "Imported from independent FCData. Confirm all restrictions in game."
-    },
-    {
-      "sourceKey": "fcdata:44",
-      "sourceUrl": "https://fcdata.io/objectives/44-champions-milestone/",
-      "title": "Champions Milestone",
-      "category": "Milestones",
-      "expires": "2031-10-01T18:59",
-      "reward": "5,000 Coins · 81+ Gold Player Pack",
-      "countHint": 3,
-      "tasks": [
-        {
-          "description": "Play 15",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Champions",
-          "rule": "Play 15 Champions matches."
-        },
-        {
-          "description": "Play 10",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Champions",
-          "rule": "Play 10 Champions matches."
-        },
-        {
-          "description": "Play 5",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Champions",
-          "rule": "Play 5 Champions matches."
-        }
-      ],
-      "detailStatus": "complete",
-      "sp": 0,
-      "notes": "Imported from independent FCData. Confirm all restrictions in game."
-    },
-    {
       "sourceKey": "fcdata:43",
       "sourceUrl": "https://fcdata.io/objectives/43-rivals-milestone/",
       "title": "Rivals Milestone",
@@ -1661,132 +1738,6 @@
           "target": 1,
           "mode": "Any",
           "rule": "Play 5 Rivals matches."
-        }
-      ],
-      "detailStatus": "complete",
-      "sp": 0,
-      "notes": "Imported from independent FCData. Confirm all restrictions in game."
-    },
-    {
-      "sourceKey": "fcdata:42",
-      "sourceUrl": "https://fcdata.io/objectives/42-squad-battles-milestone/",
-      "title": "Squad Battles Milestone",
-      "category": "Milestones",
-      "expires": "2031-10-01T18:59",
-      "reward": "Large Gold Pack",
-      "countHint": 3,
-      "tasks": [
-        {
-          "description": "Play 15",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Squad Battles",
-          "rule": "Play 15 Squad Battles Matches on any difficulty."
-        },
-        {
-          "description": "Play 10",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Squad Battles",
-          "rule": "Play 10 Squad Battles Matches on any difficulty."
-        },
-        {
-          "description": "Play 5",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Squad Battles",
-          "rule": "Play 5 Squad Battles Matches on any difficulty."
-        }
-      ],
-      "detailStatus": "complete",
-      "sp": 0,
-      "notes": "Imported from independent FCData. Confirm all restrictions in game."
-    },
-    {
-      "sourceKey": "fcdata:51",
-      "sourceUrl": "https://fcdata.io/objectives/51-moments-stars-milestone/",
-      "title": "Moments Stars Milestone",
-      "category": "Milestones",
-      "expires": "2031-10-01T18:59",
-      "reward": "Coin Boost · 5,000 Coins",
-      "countHint": 3,
-      "tasks": [
-        {
-          "description": "60 Stars",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Complete Moments challenges to earn 60 Stars."
-        },
-        {
-          "description": "30 Stars",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Complete Moments challenges to earn 30 Stars."
-        },
-        {
-          "description": "15 Stars",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Complete Moments challenges to earn 15 Stars."
-        }
-      ],
-      "detailStatus": "complete",
-      "sp": 0,
-      "notes": "Imported from independent FCData. Confirm all restrictions in game."
-    },
-    {
-      "sourceKey": "fcdata:50",
-      "sourceUrl": "https://fcdata.io/objectives/50-rush-milestone/",
-      "title": "Rush Milestone",
-      "category": "Milestones",
-      "expires": "2031-10-01T18:59",
-      "reward": "1 Of 2 78+ Gold Player Pick · Coin Boost",
-      "countHint": 6,
-      "tasks": [
-        {
-          "description": "Score 20",
-          "metric": "goals",
-          "target": 20,
-          "mode": "Rush",
-          "rule": "Score 20 goals as a team in Rush."
-        },
-        {
-          "description": "Complete 20 Bonuses",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Rush",
-          "rule": "Complete 20 Rush bonuses."
-        },
-        {
-          "description": "Complete 10 Bonuses",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Rush",
-          "rule": "Complete 10 Rush bonuses."
-        },
-        {
-          "description": "Play 15",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Rush",
-          "rule": "Play 15 Rush matches."
-        },
-        {
-          "description": "Play 10",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Rush",
-          "rule": "Play 10 Rush matches."
-        },
-        {
-          "description": "Play 5",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Rush",
-          "rule": "Play 5 Rush matches."
         }
       ],
       "detailStatus": "complete",
@@ -1864,34 +1815,111 @@
       "notes": "Imported from independent FCData. Confirm all restrictions in game."
     },
     {
-      "sourceKey": "fcdata:46",
-      "sourceUrl": "https://fcdata.io/objectives/46-co-op-milestone/",
-      "title": "Co-Op Milestone",
+      "sourceKey": "fcdata:44",
+      "sourceUrl": "https://fcdata.io/objectives/44-champions-milestone/",
+      "title": "Champions Milestone",
       "category": "Milestones",
       "expires": "2031-10-01T18:59",
-      "reward": "5,000 Coins · 80+ Gold Player Pack",
+      "reward": "5,000 Coins · 81+ Gold Player Pack",
       "countHint": 3,
       "tasks": [
         {
-          "description": "Play 50",
+          "description": "Play 15",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Champions",
+          "rule": "Play 15 Champions matches."
+        },
+        {
+          "description": "Play 10",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Champions",
+          "rule": "Play 10 Champions matches."
+        },
+        {
+          "description": "Play 5",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Champions",
+          "rule": "Play 5 Champions matches."
+        }
+      ],
+      "detailStatus": "complete",
+      "sp": 0,
+      "notes": "Imported from independent FCData. Confirm all restrictions in game."
+    },
+    {
+      "sourceKey": "fcdata:47",
+      "sourceUrl": "https://fcdata.io/objectives/47-transfer-market-milestone/",
+      "title": "Transfer Market Milestone",
+      "category": "Milestones",
+      "expires": "2031-10-01T18:59",
+      "reward": "Coin Boost",
+      "countHint": 4,
+      "tasks": [
+        {
+          "description": "List 50",
           "metric": "custom",
           "target": 1,
           "mode": "Any",
-          "rule": "Play 50 Co-Op matches."
+          "rule": "List 50 players on the Transfer Market."
+        },
+        {
+          "description": "List 25",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "List 25 players on the Transfer Market."
+        },
+        {
+          "description": "50 Buy Now",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Buy 50 players using Buy Now on the Transfer Market."
+        },
+        {
+          "description": "25 Buy Now",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Buy 25 players using Buy Now on the Transfer Market."
+        }
+      ],
+      "detailStatus": "complete",
+      "sp": 0,
+      "notes": "Imported from independent FCData. Confirm all restrictions in game."
+    },
+    {
+      "sourceKey": "fcdata:45",
+      "sourceUrl": "https://fcdata.io/objectives/45-draft-milestone/",
+      "title": "Draft Milestone",
+      "category": "Milestones",
+      "expires": "2031-10-01T18:59",
+      "reward": "Large Gold Pack",
+      "countHint": 3,
+      "tasks": [
+        {
+          "description": "Play 15",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Play 15 Draft matches."
         },
         {
           "description": "Play 10",
           "metric": "custom",
           "target": 1,
           "mode": "Any",
-          "rule": "Play 10 Co-Op matches."
+          "rule": "Play 10 Draft matches."
         },
         {
           "description": "Play 5",
           "metric": "custom",
           "target": 1,
           "mode": "Any",
-          "rule": "Play 5 Co-Op matches."
+          "rule": "Play 5 Draft matches."
         }
       ],
       "detailStatus": "complete",
@@ -1927,6 +1955,167 @@
           "target": 1,
           "mode": "Champions",
           "rule": "Win 25 Champions matches."
+        }
+      ],
+      "detailStatus": "complete",
+      "sp": 0,
+      "notes": "Imported from independent FCData. Confirm all restrictions in game."
+    },
+    {
+      "sourceKey": "fcdata:46",
+      "sourceUrl": "https://fcdata.io/objectives/46-co-op-milestone/",
+      "title": "Co-Op Milestone",
+      "category": "Milestones",
+      "expires": "2031-10-01T18:59",
+      "reward": "5,000 Coins · 80+ Gold Player Pack",
+      "countHint": 3,
+      "tasks": [
+        {
+          "description": "Play 50",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Play 50 Co-Op matches."
+        },
+        {
+          "description": "Play 10",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Play 10 Co-Op matches."
+        },
+        {
+          "description": "Play 5",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Play 5 Co-Op matches."
+        }
+      ],
+      "detailStatus": "complete",
+      "sp": 0,
+      "notes": "Imported from independent FCData. Confirm all restrictions in game."
+    },
+    {
+      "sourceKey": "fcdata:26",
+      "sourceUrl": "https://fcdata.io/objectives/26-first-team-dreams/",
+      "title": "First Team Dreams",
+      "category": "Foundations",
+      "expires": "2031-10-01T18:59",
+      "reward": "Engine · 81 Keane Lewis-Potter",
+      "countHint": 3,
+      "tasks": [
+        {
+          "description": "Targeted Investments",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Complete 3 Squad Building Challenge groups."
+        },
+        {
+          "description": "Trading Up",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Complete the Bronze Upgrade Squad Building Challenge group."
+        },
+        {
+          "description": "Players Come, Players Go",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Complete the \"Intro to Streamlined SBCs\" Squad Building Challenge group."
+        }
+      ],
+      "detailStatus": "complete",
+      "sp": 0,
+      "notes": "Imported from independent FCData. Confirm all restrictions in game."
+    },
+    {
+      "sourceKey": "fcdata:50",
+      "sourceUrl": "https://fcdata.io/objectives/50-rush-milestone/",
+      "title": "Rush Milestone",
+      "category": "Milestones",
+      "expires": "2031-10-01T18:59",
+      "reward": "1 Of 2 78+ Gold Player Pick · Coin Boost",
+      "countHint": 6,
+      "tasks": [
+        {
+          "description": "Score 20",
+          "metric": "goals",
+          "target": 20,
+          "mode": "Rush",
+          "rule": "Score 20 goals as a team in Rush."
+        },
+        {
+          "description": "Complete 20 Bonuses",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Rush",
+          "rule": "Complete 20 Rush bonuses."
+        },
+        {
+          "description": "Complete 10 Bonuses",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Rush",
+          "rule": "Complete 10 Rush bonuses."
+        },
+        {
+          "description": "Play 15",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Rush",
+          "rule": "Play 15 Rush matches."
+        },
+        {
+          "description": "Play 10",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Rush",
+          "rule": "Play 10 Rush matches."
+        },
+        {
+          "description": "Play 5",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Rush",
+          "rule": "Play 5 Rush matches."
+        }
+      ],
+      "detailStatus": "complete",
+      "sp": 0,
+      "notes": "Imported from independent FCData. Confirm all restrictions in game."
+    },
+    {
+      "sourceKey": "fcdata:51",
+      "sourceUrl": "https://fcdata.io/objectives/51-moments-stars-milestone/",
+      "title": "Moments Stars Milestone",
+      "category": "Milestones",
+      "expires": "2031-10-01T18:59",
+      "reward": "Coin Boost · 5,000 Coins",
+      "countHint": 3,
+      "tasks": [
+        {
+          "description": "60 Stars",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Complete Moments challenges to earn 60 Stars."
+        },
+        {
+          "description": "30 Stars",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Complete Moments challenges to earn 30 Stars."
+        },
+        {
+          "description": "15 Stars",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Complete Moments challenges to earn 15 Stars."
         }
       ],
       "detailStatus": "complete",
@@ -1983,41 +2172,6 @@
       "notes": "Imported from independent FCData. Confirm all restrictions in game."
     },
     {
-      "sourceKey": "fcdata:45",
-      "sourceUrl": "https://fcdata.io/objectives/45-draft-milestone/",
-      "title": "Draft Milestone",
-      "category": "Milestones",
-      "expires": "2031-10-01T18:59",
-      "reward": "Large Gold Pack",
-      "countHint": 3,
-      "tasks": [
-        {
-          "description": "Play 15",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Play 15 Draft matches."
-        },
-        {
-          "description": "Play 10",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Play 10 Draft matches."
-        },
-        {
-          "description": "Play 5",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Play 5 Draft matches."
-        }
-      ],
-      "detailStatus": "complete",
-      "sp": 0,
-      "notes": "Imported from independent FCData. Confirm all restrictions in game."
-    },
-    {
       "sourceKey": "fcdata:25",
       "sourceUrl": "https://fcdata.io/objectives/25-the-journey-begins/",
       "title": "The Journey Begins",
@@ -2060,6 +2214,111 @@
       "notes": "Imported from independent FCData. Confirm all restrictions in game."
     },
     {
+      "sourceKey": "fcdata:49",
+      "sourceUrl": "https://fcdata.io/objectives/49-squad-building-milestone/",
+      "title": "Squad Building Milestone",
+      "category": "Milestones",
+      "expires": "2031-10-01T18:59",
+      "reward": "Large Gold Pack",
+      "countHint": 3,
+      "tasks": [
+        {
+          "description": "25 SBCs",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Complete 25 Squad Building Challenge groups."
+        },
+        {
+          "description": "10 SBCs",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Complete 10 Squad Building Challenge groups."
+        },
+        {
+          "description": "5 SBCs",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Complete 5 Squad Building Challenge groups."
+        }
+      ],
+      "detailStatus": "complete",
+      "sp": 0,
+      "notes": "Imported from independent FCData. Confirm all restrictions in game."
+    },
+    {
+      "sourceKey": "fcdata:54",
+      "sourceUrl": "https://fcdata.io/objectives/54-squad-battles-mastery/",
+      "title": "Squad Battles Mastery",
+      "category": "Mastery",
+      "expires": "2031-10-01T18:59",
+      "reward": "Giant Gold Pack",
+      "countHint": 3,
+      "tasks": [
+        {
+          "description": "Win 100",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Squad Battles",
+          "rule": "Win 100 Squad Battles matches on min. Semi-Pro difficulty."
+        },
+        {
+          "description": "Win 50",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Squad Battles",
+          "rule": "Win 50 Squad Battles matches on min. Semi-Pro difficulty."
+        },
+        {
+          "description": "Win 25",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Squad Battles",
+          "rule": "Win 25 Squad Battles matches on min. Semi-Pro difficulty."
+        }
+      ],
+      "detailStatus": "complete",
+      "sp": 0,
+      "notes": "Imported from independent FCData. Confirm all restrictions in game."
+    },
+    {
+      "sourceKey": "fcdata:59",
+      "sourceUrl": "https://fcdata.io/objectives/59-first-owned-mastery/",
+      "title": "First Owned Mastery",
+      "category": "Mastery",
+      "expires": "2031-10-01T18:59",
+      "reward": "Giant Gold Pack · 10,000 Coins",
+      "countHint": 3,
+      "tasks": [
+        {
+          "description": "First Owned Win 100",
+          "metric": "wins",
+          "target": 100,
+          "mode": "Any",
+          "rule": "Win 100 matches in any FUT game mode with a starting squad of First Owned players."
+        },
+        {
+          "description": "First Owned Win 50",
+          "metric": "wins",
+          "target": 50,
+          "mode": "Any",
+          "rule": "Win 50 matches in any FUT game mode with a starting squad of First Owned players."
+        },
+        {
+          "description": "First Owned Win 25",
+          "metric": "wins",
+          "target": 25,
+          "mode": "Any",
+          "rule": "Win 25 matches in any FUT game mode with a starting squad of First Owned players."
+        }
+      ],
+      "detailStatus": "complete",
+      "sp": 0,
+      "notes": "Imported from independent FCData. Confirm all restrictions in game."
+    },
+    {
       "sourceKey": "fcdata:28",
       "sourceUrl": "https://fcdata.io/objectives/28-total-football/",
       "title": "Total Football",
@@ -2095,55 +2354,34 @@
       "notes": "Imported from independent FCData. Confirm all restrictions in game."
     },
     {
-      "sourceKey": "fcdata:58",
-      "sourceUrl": "https://fcdata.io/objectives/58-goals-and-assist-mastery/",
-      "title": "Goals and Assist Mastery",
-      "category": "Mastery",
+      "sourceKey": "fcdata:42",
+      "sourceUrl": "https://fcdata.io/objectives/42-squad-battles-milestone/",
+      "title": "Squad Battles Milestone",
+      "category": "Milestones",
       "expires": "2031-10-01T18:59",
-      "reward": "Stadium Trophy · Giant Gold Pack",
-      "countHint": 6,
+      "reward": "Large Gold Pack",
+      "countHint": 3,
       "tasks": [
         {
-          "description": "50 Assists from Crosses",
+          "description": "Play 15",
           "metric": "custom",
           "target": 1,
-          "mode": "Any",
-          "rule": "Assist 50 times from a cross in any FUT game mode."
+          "mode": "Squad Battles",
+          "rule": "Play 15 Squad Battles Matches on any difficulty."
         },
         {
-          "description": "50 Direct Free Kicks",
+          "description": "Play 10",
           "metric": "custom",
           "target": 1,
-          "mode": "Any",
-          "rule": "Score 50 direct Free Kicks in any FUT game mode."
+          "mode": "Squad Battles",
+          "rule": "Play 10 Squad Battles Matches on any difficulty."
         },
         {
-          "description": "Score 500",
+          "description": "Play 5",
           "metric": "custom",
           "target": 1,
-          "mode": "Any",
-          "rule": "Score 500 times in Squad Battles on min. Semi-Pro difficulty (or Rivals/Champions/Live Events)."
-        },
-        {
-          "description": "Score 100",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Score 100 times in Squad Battles on min. Semi-Pro difficulty (or Rivals/Champions/Live Events)."
-        },
-        {
-          "description": "Assist 500",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Assist 500 times in Squad Battles on min. Semi-Pro difficulty (or Rivals/Champions/Live Events)."
-        },
-        {
-          "description": "Assist 100",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Assist 100 times in Squad Battles on min. Semi-Pro difficulty (or Rivals/Champions/Live Events)."
+          "mode": "Squad Battles",
+          "rule": "Play 5 Squad Battles Matches on any difficulty."
         }
       ],
       "detailStatus": "complete",
