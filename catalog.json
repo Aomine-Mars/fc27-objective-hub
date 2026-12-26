@@ -2,7 +2,7 @@
   "version": 2,
   "source": "FCData public objective pages",
   "sourceUrl": "https://fcdata.io/objectives",
-  "updatedAt": "2026-12-25T18:44:56.893806+00:00",
+  "updatedAt": "2026-12-26T00:05:20.357641+00:00",
   "sourceMode": "SCHEDULED STATIC UPDATE",
   "live": false,
   "totalFound": 52,
@@ -15,6 +15,34 @@
     "Scheduled snapshot; manual progress only."
   ],
   "groups": [
+    {
+      "sourceKey": "fcdata:304",
+      "sourceUrl": "https://fcdata.io/objectives/304-formation-champions-objective-ii/",
+      "title": "Formation Champions Objective II",
+      "category": "Campaign",
+      "expires": "2026-12-29T09:59",
+      "reward": "50 Champions Tokens",
+      "countHint": 2,
+      "tasks": [
+        {
+          "description": "Built on Two",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Champions",
+          "rule": "Score in 5 separate matches using the 4-2-3-1 or 4-2-2-2 (without changing) in FUT Champions."
+        },
+        {
+          "description": "Wing-Back Rampage",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Champions",
+          "rule": "Score in 3 separate matches using the 3-4-2-1 or 3-5-2 (without changing) in FUT Champions."
+        }
+      ],
+      "detailStatus": "complete",
+      "sp": 0,
+      "notes": "Imported from independent FCData. Confirm all restrictions in game."
+    },
     {
       "sourceKey": "fcdata:303",
       "sourceUrl": "https://fcdata.io/objectives/303-winter-wildcards-daily-login-completionist/",
@@ -114,69 +142,27 @@
       "notes": "Imported from independent FCData. Confirm all restrictions in game."
     },
     {
-      "sourceKey": "fcdata:304",
-      "sourceUrl": "https://fcdata.io/objectives/304-formation-champions-objective-ii/",
-      "title": "Formation Champions Objective II",
-      "category": "Campaign",
-      "expires": "2026-12-29T09:59",
-      "reward": "50 Champions Tokens",
+      "sourceKey": "fcdata:223",
+      "sourceUrl": "https://fcdata.io/objectives/223-daily-objectives/",
+      "title": "Daily Objectives",
+      "category": "Daily",
+      "expires": "2026-12-31T18:59",
+      "reward": "10",
       "countHint": 2,
       "tasks": [
         {
-          "description": "Built on Two",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Champions",
-          "rule": "Score in 5 separate matches using the 4-2-3-1 or 4-2-2-2 (without changing) in FUT Champions."
-        },
-        {
-          "description": "Wing-Back Rampage",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Champions",
-          "rule": "Score in 3 separate matches using the 3-4-2-1 or 3-5-2 (without changing) in FUT Champions."
-        }
-      ],
-      "detailStatus": "complete",
-      "sp": 0,
-      "notes": "Imported from independent FCData. Confirm all restrictions in game."
-    },
-    {
-      "sourceKey": "fcdata:322",
-      "sourceUrl": "https://fcdata.io/objectives/322-winter-wildcards-live-event-completionist/",
-      "title": "Winter Wildcards Live Event Completionist",
-      "category": "Campaign",
-      "expires": "2027-01-01T18:59",
-      "reward": "86 Rodrigo De Paul · Positional Excellence",
-      "countHint": 4,
-      "tasks": [
-        {
-          "description": "Complete Snowball Brawl",
+          "description": "Play 1",
           "metric": "custom",
           "target": 1,
           "mode": "Any",
-          "rule": "Complete the Winter Wildcards Snowball Brawl Objective."
+          "rule": "Play 1 match in any FUT game mode."
         },
         {
-          "description": "Complete Snowy Showoff",
-          "metric": "custom",
-          "target": 1,
+          "description": "Scoring Success",
+          "metric": "goals",
+          "target": 2,
           "mode": "Any",
-          "rule": "Complete the Winter Wildcards Snowy Showoff Objective."
-        },
-        {
-          "description": "Complete Silver Stars",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Complete the Winter Wildcards Silver Stars Objective."
-        },
-        {
-          "description": "Complete Frozen Frenzy",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Complete the Winter Wildcards Frozen Frenzy Objective."
+          "rule": "Score 2 goals in any FUT game mode."
         }
       ],
       "detailStatus": "complete",
@@ -436,6 +422,48 @@
       "notes": "Imported from independent FCData. Confirm all restrictions in game."
     },
     {
+      "sourceKey": "fcdata:322",
+      "sourceUrl": "https://fcdata.io/objectives/322-winter-wildcards-live-event-completionist/",
+      "title": "Winter Wildcards Live Event Completionist",
+      "category": "Campaign",
+      "expires": "2027-01-01T18:59",
+      "reward": "86 Rodrigo De Paul · Positional Excellence",
+      "countHint": 4,
+      "tasks": [
+        {
+          "description": "Complete Snowball Brawl",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Complete the Winter Wildcards Snowball Brawl Objective."
+        },
+        {
+          "description": "Complete Snowy Showoff",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Complete the Winter Wildcards Snowy Showoff Objective."
+        },
+        {
+          "description": "Complete Silver Stars",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Complete the Winter Wildcards Silver Stars Objective."
+        },
+        {
+          "description": "Complete Frozen Frenzy",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Complete the Winter Wildcards Frozen Frenzy Objective."
+        }
+      ],
+      "detailStatus": "complete",
+      "sp": 0,
+      "notes": "Imported from independent FCData. Confirm all restrictions in game."
+    },
+    {
       "sourceKey": "fcdata:289",
       "sourceUrl": "https://fcdata.io/objectives/289-frozen-frenzy/",
       "title": "Frozen Frenzy",
@@ -471,34 +499,6 @@
           "target": 1,
           "mode": "Any",
           "rule": "Score 1 goal in the Winter Wildcards Frozen Frenzy Live Event."
-        }
-      ],
-      "detailStatus": "complete",
-      "sp": 0,
-      "notes": "Imported from independent FCData. Confirm all restrictions in game."
-    },
-    {
-      "sourceKey": "fcdata:223",
-      "sourceUrl": "https://fcdata.io/objectives/223-daily-objectives/",
-      "title": "Daily Objectives",
-      "category": "Daily",
-      "expires": "2026-12-31T18:59",
-      "reward": "10",
-      "countHint": 2,
-      "tasks": [
-        {
-          "description": "Play 1",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Play 1 match in any FUT game mode."
-        },
-        {
-          "description": "Scoring Success",
-          "metric": "goals",
-          "target": 2,
-          "mode": "Any",
-          "rule": "Score 2 goals in any FUT game mode."
         }
       ],
       "detailStatus": "complete",
