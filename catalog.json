@@ -2,12 +2,12 @@
   "version": 2,
   "source": "FCData public objective pages",
   "sourceUrl": "https://fcdata.io/objectives",
-  "updatedAt": "2026-12-29T12:38:33.194537+00:00",
+  "updatedAt": "2026-12-29T22:14:35.529743+00:00",
   "sourceMode": "SCHEDULED STATIC UPDATE",
   "live": false,
-  "totalFound": 51,
-  "reportedActive": 51,
-  "detailCount": 51,
+  "totalFound": 52,
+  "reportedActive": 52,
+  "detailCount": 52,
   "skipped": 0,
   "coverage": "complete",
   "warnings": [
@@ -15,6 +15,90 @@
     "Scheduled snapshot; manual progress only."
   ],
   "groups": [
+    {
+      "sourceKey": "fcdata:250",
+      "sourceUrl": "https://fcdata.io/objectives/250-the-top-500-fc-pro-open-cup-2/",
+      "title": "The Top 500: FC Pro Open Cup 2",
+      "category": "FC Pro",
+      "expires": "2027-01-05T18:59",
+      "reward": "Badge · Fc Pro Open Trophy",
+      "countHint": 10,
+      "tasks": [
+        {
+          "description": "Top 500 in Oceania",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Finish top 500 in the Oceania region in the FC Pro Open Cup 2."
+        },
+        {
+          "description": "Top 500 in North America",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Finish top 500 in the North America region in the FC Pro Open Cup 2."
+        },
+        {
+          "description": "Top 500 in Middle East",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Finish top 500 in the Middle East region in the FC Pro Open Cup 2."
+        },
+        {
+          "description": "Top 500 in LATAM South",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Finish top 500 in the LATAM South region in the FC Pro Open Cup 2."
+        },
+        {
+          "description": "Top 500 in LATAM North",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Finish top 500 in the LATAM North region in the FC Pro Open Cup 2."
+        },
+        {
+          "description": "Top 500 in Europe East",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Finish top 500 in the Europe East region in the FC Pro Open Cup 2."
+        },
+        {
+          "description": "Top 500 in Europe West",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Finish top 500 in the Europe West region in the FC Pro Open Cup 2."
+        },
+        {
+          "description": "Top 500 in Asia South",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Finish top 500 in the Asia South region in the FC Pro Open Cup 2."
+        },
+        {
+          "description": "Top 500 in Asia North",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Finish top 500 in the Asia North region in the FC Pro Open Cup 2."
+        },
+        {
+          "description": "Top 500 in Africa",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Finish top 500 in the Africa region in the FC Pro Open Cup 2."
+        }
+      ],
+      "detailStatus": "complete",
+      "sp": 0,
+      "notes": "Imported from independent FCData. Confirm all restrictions in game."
+    },
     {
       "sourceKey": "fcdata:301",
       "sourceUrl": "https://fcdata.io/objectives/301-snowy-showoff/",
@@ -198,6 +282,48 @@
       "notes": "Imported from independent FCData. Confirm all restrictions in game."
     },
     {
+      "sourceKey": "fcdata:322",
+      "sourceUrl": "https://fcdata.io/objectives/322-winter-wildcards-live-event-completionist/",
+      "title": "Winter Wildcards Live Event Completionist",
+      "category": "Campaign",
+      "expires": "2027-01-01T18:59",
+      "reward": "86 Rodrigo De Paul · Positional Excellence",
+      "countHint": 4,
+      "tasks": [
+        {
+          "description": "Complete Snowball Brawl",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Complete the Winter Wildcards Snowball Brawl Objective."
+        },
+        {
+          "description": "Complete Snowy Showoff",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Complete the Winter Wildcards Snowy Showoff Objective."
+        },
+        {
+          "description": "Complete Silver Stars",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Complete the Winter Wildcards Silver Stars Objective."
+        },
+        {
+          "description": "Complete Frozen Frenzy",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Complete the Winter Wildcards Frozen Frenzy Objective."
+        }
+      ],
+      "detailStatus": "complete",
+      "sp": 0,
+      "notes": "Imported from independent FCData. Confirm all restrictions in game."
+    },
+    {
       "sourceKey": "fcdata:243",
       "sourceUrl": "https://fcdata.io/objectives/243-holiday-sweater-evolving-stage-3/",
       "title": "Holiday Sweater Evolving - Stage 3",
@@ -226,6 +352,139 @@
           "target": 3,
           "mode": "Any",
           "rule": "Play 3 matches in any Football Ultimate Team game mode while having the Holiday Sweater Evolving - Stage 3 Kit equipped."
+        }
+      ],
+      "detailStatus": "complete",
+      "sp": 0,
+      "notes": "Imported from independent FCData. Confirm all restrictions in game."
+    },
+    {
+      "sourceKey": "fcdata:226",
+      "sourceUrl": "https://fcdata.io/objectives/226-seasonal-objective/",
+      "title": "Seasonal Objective",
+      "category": "Season",
+      "expires": "2027-01-14T08:59",
+      "reward": "500",
+      "countHint": 5,
+      "tasks": [
+        {
+          "description": "Play 25",
+          "metric": "matches",
+          "target": 25,
+          "mode": "Any",
+          "rule": "Play 25 matches in Squad Battles on any difficulty (or Rivals/Champions)."
+        },
+        {
+          "description": "Play 20",
+          "metric": "matches",
+          "target": 20,
+          "mode": "Any",
+          "rule": "Play 20 matches in Squad Battles on any difficulty (or Rivals/Champions)."
+        },
+        {
+          "description": "Play 15",
+          "metric": "matches",
+          "target": 15,
+          "mode": "Any",
+          "rule": "Play 15 matches in Squad Battles on any difficulty (or Rivals/Champions)."
+        },
+        {
+          "description": "Play 10",
+          "metric": "matches",
+          "target": 10,
+          "mode": "Any",
+          "rule": "Play 10 matches in Squad Battles on any difficulty (or Rivals/Champions)."
+        },
+        {
+          "description": "Play 5",
+          "metric": "matches",
+          "target": 5,
+          "mode": "Any",
+          "rule": "Play 5 matches in Squad Battles on any difficulty (or Rivals/Champions)."
+        }
+      ],
+      "detailStatus": "complete",
+      "sp": 0,
+      "notes": "Imported from independent FCData. Confirm all restrictions in game."
+    },
+    {
+      "sourceKey": "fcdata:230",
+      "sourceUrl": "https://fcdata.io/objectives/230-weekly-objectives/",
+      "title": "Weekly Objectives",
+      "category": "Weekly",
+      "expires": "2026-12-31T18:59",
+      "reward": "1,000",
+      "countHint": 5,
+      "tasks": [
+        {
+          "description": "Score 10",
+          "metric": "goals",
+          "target": 10,
+          "mode": "Any",
+          "rule": "Score 10 goals in any FUT game mode using a player from Arsenal (Premier League)."
+        },
+        {
+          "description": "Win 10",
+          "metric": "wins",
+          "target": 10,
+          "mode": "Any",
+          "rule": "Win 10 matches in Squad Battles on min. Semi-Pro difficulty (or Rivals/Champions/Live Events/Rush)."
+        },
+        {
+          "description": "Play 10",
+          "metric": "matches",
+          "target": 10,
+          "mode": "Any",
+          "rule": "Play 10 matches in Squad Battles on any difficulty (or Rush/Rivals)."
+        },
+        {
+          "description": "Buy 10",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Buy 10 Player Items using Buy Now in the Transfer Market."
+        },
+        {
+          "description": "List 10",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "List 10 player items in the Transfer Market."
+        }
+      ],
+      "detailStatus": "complete",
+      "sp": 0,
+      "notes": "Imported from independent FCData. Confirm all restrictions in game."
+    },
+    {
+      "sourceKey": "fcdata:241",
+      "sourceUrl": "https://fcdata.io/objectives/241-holiday-sweater-evolving-stage-1/",
+      "title": "Holiday Sweater Evolving - Stage 1",
+      "category": "Season",
+      "expires": "2027-01-14T08:59",
+      "reward": "Holiday Sweaters Kit 2 · 100",
+      "countHint": 3,
+      "tasks": [
+        {
+          "description": "Win 3",
+          "metric": "wins",
+          "target": 3,
+          "mode": "Any",
+          "rule": "Win 3 matches in any Football Ultimate Team game mode while having the Holiday Sweater Evolving - Stage 1 Kit equipped."
+        },
+        {
+          "description": "Score 3",
+          "metric": "goals",
+          "target": 3,
+          "mode": "Any",
+          "rule": "Score 3 goals in any Football Ultimate Team game mode while having the Holiday Sweater Evolving - Stage 1 Kit equipped."
+        },
+        {
+          "description": "Play 3",
+          "metric": "matches",
+          "target": 3,
+          "mode": "Any",
+          "rule": "Play 3 matches in any Football Ultimate Team game mode while having the Holiday Sweater Evolving - Stage 1 Kit equipped."
         }
       ],
       "detailStatus": "complete",
@@ -289,181 +548,6 @@
           "target": 2,
           "mode": "Any",
           "rule": "Score 2 goals in any FUT game mode."
-        }
-      ],
-      "detailStatus": "complete",
-      "sp": 0,
-      "notes": "Imported from independent FCData. Confirm all restrictions in game."
-    },
-    {
-      "sourceKey": "fcdata:226",
-      "sourceUrl": "https://fcdata.io/objectives/226-seasonal-objective/",
-      "title": "Seasonal Objective",
-      "category": "Season",
-      "expires": "2027-01-14T08:59",
-      "reward": "500",
-      "countHint": 5,
-      "tasks": [
-        {
-          "description": "Play 25",
-          "metric": "matches",
-          "target": 25,
-          "mode": "Any",
-          "rule": "Play 25 matches in Squad Battles on any difficulty (or Rivals/Champions)."
-        },
-        {
-          "description": "Play 20",
-          "metric": "matches",
-          "target": 20,
-          "mode": "Any",
-          "rule": "Play 20 matches in Squad Battles on any difficulty (or Rivals/Champions)."
-        },
-        {
-          "description": "Play 15",
-          "metric": "matches",
-          "target": 15,
-          "mode": "Any",
-          "rule": "Play 15 matches in Squad Battles on any difficulty (or Rivals/Champions)."
-        },
-        {
-          "description": "Play 10",
-          "metric": "matches",
-          "target": 10,
-          "mode": "Any",
-          "rule": "Play 10 matches in Squad Battles on any difficulty (or Rivals/Champions)."
-        },
-        {
-          "description": "Play 5",
-          "metric": "matches",
-          "target": 5,
-          "mode": "Any",
-          "rule": "Play 5 matches in Squad Battles on any difficulty (or Rivals/Champions)."
-        }
-      ],
-      "detailStatus": "complete",
-      "sp": 0,
-      "notes": "Imported from independent FCData. Confirm all restrictions in game."
-    },
-    {
-      "sourceKey": "fcdata:322",
-      "sourceUrl": "https://fcdata.io/objectives/322-winter-wildcards-live-event-completionist/",
-      "title": "Winter Wildcards Live Event Completionist",
-      "category": "Campaign",
-      "expires": "2027-01-01T18:59",
-      "reward": "86 Rodrigo De Paul · Positional Excellence",
-      "countHint": 4,
-      "tasks": [
-        {
-          "description": "Complete Snowball Brawl",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Complete the Winter Wildcards Snowball Brawl Objective."
-        },
-        {
-          "description": "Complete Snowy Showoff",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Complete the Winter Wildcards Snowy Showoff Objective."
-        },
-        {
-          "description": "Complete Silver Stars",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Complete the Winter Wildcards Silver Stars Objective."
-        },
-        {
-          "description": "Complete Frozen Frenzy",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Complete the Winter Wildcards Frozen Frenzy Objective."
-        }
-      ],
-      "detailStatus": "complete",
-      "sp": 0,
-      "notes": "Imported from independent FCData. Confirm all restrictions in game."
-    },
-    {
-      "sourceKey": "fcdata:241",
-      "sourceUrl": "https://fcdata.io/objectives/241-holiday-sweater-evolving-stage-1/",
-      "title": "Holiday Sweater Evolving - Stage 1",
-      "category": "Season",
-      "expires": "2027-01-14T08:59",
-      "reward": "Holiday Sweaters Kit 2 · 100",
-      "countHint": 3,
-      "tasks": [
-        {
-          "description": "Win 3",
-          "metric": "wins",
-          "target": 3,
-          "mode": "Any",
-          "rule": "Win 3 matches in any Football Ultimate Team game mode while having the Holiday Sweater Evolving - Stage 1 Kit equipped."
-        },
-        {
-          "description": "Score 3",
-          "metric": "goals",
-          "target": 3,
-          "mode": "Any",
-          "rule": "Score 3 goals in any Football Ultimate Team game mode while having the Holiday Sweater Evolving - Stage 1 Kit equipped."
-        },
-        {
-          "description": "Play 3",
-          "metric": "matches",
-          "target": 3,
-          "mode": "Any",
-          "rule": "Play 3 matches in any Football Ultimate Team game mode while having the Holiday Sweater Evolving - Stage 1 Kit equipped."
-        }
-      ],
-      "detailStatus": "complete",
-      "sp": 0,
-      "notes": "Imported from independent FCData. Confirm all restrictions in game."
-    },
-    {
-      "sourceKey": "fcdata:230",
-      "sourceUrl": "https://fcdata.io/objectives/230-weekly-objectives/",
-      "title": "Weekly Objectives",
-      "category": "Weekly",
-      "expires": "2026-12-31T18:59",
-      "reward": "1,000",
-      "countHint": 5,
-      "tasks": [
-        {
-          "description": "Score 10",
-          "metric": "goals",
-          "target": 10,
-          "mode": "Any",
-          "rule": "Score 10 goals in any FUT game mode using a player from Arsenal (Premier League)."
-        },
-        {
-          "description": "Win 10",
-          "metric": "wins",
-          "target": 10,
-          "mode": "Any",
-          "rule": "Win 10 matches in Squad Battles on min. Semi-Pro difficulty (or Rivals/Champions/Live Events/Rush)."
-        },
-        {
-          "description": "Play 10",
-          "metric": "matches",
-          "target": 10,
-          "mode": "Any",
-          "rule": "Play 10 matches in Squad Battles on any difficulty (or Rush/Rivals)."
-        },
-        {
-          "description": "Buy 10",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Buy 10 Player Items using Buy Now in the Transfer Market."
-        },
-        {
-          "description": "List 10",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "List 10 player items in the Transfer Market."
         }
       ],
       "detailStatus": "complete",
@@ -597,69 +681,6 @@
       "notes": "Imported from independent FCData. Confirm all restrictions in game."
     },
     {
-      "sourceKey": "fcdata:287",
-      "sourceUrl": "https://fcdata.io/objectives/287-into-the-blizzard/",
-      "title": "Into the Blizzard",
-      "category": "Campaign",
-      "expires": "2027-01-01T18:59",
-      "reward": "200 PL Barclaysmen Tokens · Winter Wildcards Premium Badge",
-      "countHint": 7,
-      "tasks": [
-        {
-          "description": "Shatter the Ice",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Score at least 1 power shot goal in 15 separate matches in Squad Battles on min. Semi-Pro difficulty (or Rush/Rivals/Champions/Live Events)."
-        },
-        {
-          "description": "Snowed In",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Concede 3 goals or less in 10 separate matches in Squad Battles on min. Semi-Pro difficulty (or Rush/Rivals/Champions/Live Events)."
-        },
-        {
-          "description": "Crystal Finish",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Score at least 1 finesse goal in 20 separate matches in Squad Battles on min. Semi-Pro difficulty (or Rush/Rivals/Champions/Live Events)."
-        },
-        {
-          "description": "Through the Crevasse",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Assist 25 goals with a ground through ball in any FUT game mode."
-        },
-        {
-          "description": "Snowball Roll",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Score 25 low-driven goals in any FUT game mode."
-        },
-        {
-          "description": "Ice Cold Passing",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Assist at least 1 goal in 30 separate matches in any FUT game mode."
-        },
-        {
-          "description": "Avalanche of Goals",
-          "metric": "goals",
-          "target": 60,
-          "mode": "Any",
-          "rule": "Score 60 goals in any FUT game mode."
-        }
-      ],
-      "detailStatus": "complete",
-      "sp": 0,
-      "notes": "Imported from independent FCData. Confirm all restrictions in game."
-    },
-    {
       "sourceKey": "fcdata:294",
       "sourceUrl": "https://fcdata.io/objectives/294-winter-wildcards-crafting-upgrade-completionist/",
       "title": "Winter Wildcards Crafting Upgrade Completionist",
@@ -772,6 +793,69 @@
           "target": 1,
           "mode": "Any",
           "rule": "Complete the Winter Wildcards Crafting Upgrade SBC 10 times."
+        }
+      ],
+      "detailStatus": "complete",
+      "sp": 0,
+      "notes": "Imported from independent FCData. Confirm all restrictions in game."
+    },
+    {
+      "sourceKey": "fcdata:287",
+      "sourceUrl": "https://fcdata.io/objectives/287-into-the-blizzard/",
+      "title": "Into the Blizzard",
+      "category": "Campaign",
+      "expires": "2027-01-01T18:59",
+      "reward": "200 PL Barclaysmen Tokens · Winter Wildcards Premium Badge",
+      "countHint": 7,
+      "tasks": [
+        {
+          "description": "Shatter the Ice",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Score at least 1 power shot goal in 15 separate matches in Squad Battles on min. Semi-Pro difficulty (or Rush/Rivals/Champions/Live Events)."
+        },
+        {
+          "description": "Snowed In",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Concede 3 goals or less in 10 separate matches in Squad Battles on min. Semi-Pro difficulty (or Rush/Rivals/Champions/Live Events)."
+        },
+        {
+          "description": "Crystal Finish",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Score at least 1 finesse goal in 20 separate matches in Squad Battles on min. Semi-Pro difficulty (or Rush/Rivals/Champions/Live Events)."
+        },
+        {
+          "description": "Through the Crevasse",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Assist 25 goals with a ground through ball in any FUT game mode."
+        },
+        {
+          "description": "Snowball Roll",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Score 25 low-driven goals in any FUT game mode."
+        },
+        {
+          "description": "Ice Cold Passing",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Assist at least 1 goal in 30 separate matches in any FUT game mode."
+        },
+        {
+          "description": "Avalanche of Goals",
+          "metric": "goals",
+          "target": 60,
+          "mode": "Any",
+          "rule": "Score 60 goals in any FUT game mode."
         }
       ],
       "detailStatus": "complete",
@@ -961,41 +1045,6 @@
       "notes": "Imported from independent FCData. Confirm all restrictions in game."
     },
     {
-      "sourceKey": "fcdata:264",
-      "sourceUrl": "https://fcdata.io/objectives/264-london-blues/",
-      "title": "London Blues",
-      "category": "Season",
-      "expires": "2027-01-14T08:59",
-      "reward": "88 Frank Lampard (loan) · 300 PL Barclaysmen Tokens",
-      "countHint": 3,
-      "tasks": [
-        {
-          "description": "POTY",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Assist at least 2 goals in the PL Barclaysmen Live Event with a through ball using a player from England."
-        },
-        {
-          "description": "Champions",
-          "metric": "matches",
-          "target": 10,
-          "mode": "Champions",
-          "rule": "Play 10 matches in the PL Barclaysmen Live Event with min. 1 Men’s Chelsea player in your starting 11."
-        },
-        {
-          "description": "Golden Boot",
-          "metric": "goals",
-          "target": 5,
-          "mode": "Any",
-          "rule": "Score 5 goals in the PL Barclaysmen Live Event with a player from France."
-        }
-      ],
-      "detailStatus": "complete",
-      "sp": 0,
-      "notes": "Imported from independent FCData. Confirm all restrictions in game."
-    },
-    {
       "sourceKey": "fcdata:246",
       "sourceUrl": "https://fcdata.io/objectives/246-welcome-to-premier-league-barclaysmen/",
       "title": "Welcome to Premier League Barclaysmen",
@@ -1024,6 +1073,41 @@
           "target": 1,
           "mode": "Any",
           "rule": "Play 1 match in any FUT game mode."
+        }
+      ],
+      "detailStatus": "complete",
+      "sp": 0,
+      "notes": "Imported from independent FCData. Confirm all restrictions in game."
+    },
+    {
+      "sourceKey": "fcdata:264",
+      "sourceUrl": "https://fcdata.io/objectives/264-london-blues/",
+      "title": "London Blues",
+      "category": "Season",
+      "expires": "2027-01-14T08:59",
+      "reward": "88 Frank Lampard (loan) · 300 PL Barclaysmen Tokens",
+      "countHint": 3,
+      "tasks": [
+        {
+          "description": "POTY",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Assist at least 2 goals in the PL Barclaysmen Live Event with a through ball using a player from England."
+        },
+        {
+          "description": "Champions",
+          "metric": "matches",
+          "target": 10,
+          "mode": "Champions",
+          "rule": "Play 10 matches in the PL Barclaysmen Live Event with min. 1 Men’s Chelsea player in your starting 11."
+        },
+        {
+          "description": "Golden Boot",
+          "metric": "goals",
+          "target": 5,
+          "mode": "Any",
+          "rule": "Score 5 goals in the PL Barclaysmen Live Event with a player from France."
         }
       ],
       "detailStatus": "complete",
@@ -1325,41 +1409,6 @@
       "notes": "Imported from independent FCData. Confirm all restrictions in game."
     },
     {
-      "sourceKey": "fcdata:48",
-      "sourceUrl": "https://fcdata.io/objectives/48-live-events-milestone/",
-      "title": "Live Events Milestone",
-      "category": "Milestones",
-      "expires": "2031-10-01T18:59",
-      "reward": "1 Of 2 80+ Gold Player Pick",
-      "countHint": 3,
-      "tasks": [
-        {
-          "description": "Play 20",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Live Events",
-          "rule": "Play 20 Live Events matches."
-        },
-        {
-          "description": "Play 10",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Live Events",
-          "rule": "Play 10 Live Events matches."
-        },
-        {
-          "description": "Play 5",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Live Events",
-          "rule": "Play 5 Live Events matches."
-        }
-      ],
-      "detailStatus": "complete",
-      "sp": 0,
-      "notes": "Imported from independent FCData. Confirm all restrictions in game."
-    },
-    {
       "sourceKey": "fcdata:25",
       "sourceUrl": "https://fcdata.io/objectives/25-the-journey-begins/",
       "title": "The Journey Begins",
@@ -1395,6 +1444,41 @@
           "target": 1,
           "mode": "Any",
           "rule": "Play any Live Events match (or Rivals/Squad Battles)."
+        }
+      ],
+      "detailStatus": "complete",
+      "sp": 0,
+      "notes": "Imported from independent FCData. Confirm all restrictions in game."
+    },
+    {
+      "sourceKey": "fcdata:48",
+      "sourceUrl": "https://fcdata.io/objectives/48-live-events-milestone/",
+      "title": "Live Events Milestone",
+      "category": "Milestones",
+      "expires": "2031-10-01T18:59",
+      "reward": "1 Of 2 80+ Gold Player Pick",
+      "countHint": 3,
+      "tasks": [
+        {
+          "description": "Play 20",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Live Events",
+          "rule": "Play 20 Live Events matches."
+        },
+        {
+          "description": "Play 10",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Live Events",
+          "rule": "Play 10 Live Events matches."
+        },
+        {
+          "description": "Play 5",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Live Events",
+          "rule": "Play 5 Live Events matches."
         }
       ],
       "detailStatus": "complete",
