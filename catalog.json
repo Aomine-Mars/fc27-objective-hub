@@ -2,7 +2,7 @@
   "version": 2,
   "source": "FCData public objective pages",
   "sourceUrl": "https://fcdata.io/objectives",
-  "updatedAt": "2027-01-01T22:17:46.698487+00:00",
+  "updatedAt": "2027-01-02T06:30:37.877840+00:00",
   "sourceMode": "SCHEDULED STATIC UPDATE",
   "live": false,
   "totalFound": 49,
@@ -912,6 +912,55 @@
       "notes": "Imported from independent FCData. Confirm all restrictions in game."
     },
     {
+      "sourceKey": "fcdata:270",
+      "sourceUrl": "https://fcdata.io/objectives/270-season-3-pl-barclaysmen-tiered-objective/",
+      "title": "Season 3 PL Barclaysmen Tiered Objective",
+      "category": "Campaign",
+      "expires": "2027-01-14T08:59",
+      "reward": "No reward listed",
+      "countHint": 5,
+      "tasks": [
+        {
+          "description": "Tier 5",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Reach 150,000 Points in the Premier League Barclaysmen Live Event."
+        },
+        {
+          "description": "Tier 4",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Reach 130,000 Points in the Premier League Barclaysmen Live Event."
+        },
+        {
+          "description": "Tier 3",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Reach 110,000 Points in the Premier League Barclaysmen Live Event."
+        },
+        {
+          "description": "Tier 2",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Reach 40,000 Points in the Premier League Barclaysmen Live Event."
+        },
+        {
+          "description": "Tier 1",
+          "metric": "custom",
+          "target": 1,
+          "mode": "Any",
+          "rule": "Reach 17,500 Points in the Premier League Barclaysmen Live Event."
+        }
+      ],
+      "detailStatus": "complete",
+      "sp": 0,
+      "notes": "Imported from independent FCData. Confirm all restrictions in game."
+    },
+    {
       "sourceKey": "fcdata:264",
       "sourceUrl": "https://fcdata.io/objectives/264-london-blues/",
       "title": "London Blues",
@@ -975,55 +1024,6 @@
           "target": 1,
           "mode": "Any",
           "rule": "Play 1 match in any FUT game mode."
-        }
-      ],
-      "detailStatus": "complete",
-      "sp": 0,
-      "notes": "Imported from independent FCData. Confirm all restrictions in game."
-    },
-    {
-      "sourceKey": "fcdata:270",
-      "sourceUrl": "https://fcdata.io/objectives/270-season-3-pl-barclaysmen-tiered-objective/",
-      "title": "Season 3 PL Barclaysmen Tiered Objective",
-      "category": "Campaign",
-      "expires": "2027-01-14T08:59",
-      "reward": "No reward listed",
-      "countHint": 5,
-      "tasks": [
-        {
-          "description": "Tier 5",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Reach 150,000 Points in the Premier League Barclaysmen Live Event."
-        },
-        {
-          "description": "Tier 4",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Reach 130,000 Points in the Premier League Barclaysmen Live Event."
-        },
-        {
-          "description": "Tier 3",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Reach 110,000 Points in the Premier League Barclaysmen Live Event."
-        },
-        {
-          "description": "Tier 2",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Reach 40,000 Points in the Premier League Barclaysmen Live Event."
-        },
-        {
-          "description": "Tier 1",
-          "metric": "custom",
-          "target": 1,
-          "mode": "Any",
-          "rule": "Reach 17,500 Points in the Premier League Barclaysmen Live Event."
         }
       ],
       "detailStatus": "complete",
